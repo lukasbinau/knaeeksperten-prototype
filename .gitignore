@@ -1,0 +1,10 @@
+# Private / bulky local material: never published
+research-easyme-and-hosting.md
+scraped/
+3d/source/
+3d/renders/
+*.blend
+*.blend1
+.claude/settings.local.json
+tools/youtube_ids.txt
+__pycache__/

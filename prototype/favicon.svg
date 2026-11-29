@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Knæeksperten">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M47 463 L275 92" stroke="#b0512b" stroke-width="86"/>
+    <path d="M312 48 L401 276 L230 452" stroke="#8a9a5b" stroke-width="86"/>
+  </g>
+  <circle cx="182" cy="262" r="53" fill="#8c3d1f" stroke="#f2e9dd" stroke-width="9"/>
+  <circle cx="401" cy="276" r="53" fill="#6b7a44" stroke="#f2e9dd" stroke-width="9"/>
+</svg>

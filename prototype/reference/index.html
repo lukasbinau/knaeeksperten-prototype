@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D reference board · Knæeksperten</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..700,100&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#f2e9dd; --bg2:#e9dccb; --surface:#f8f1e7; --ink:#2b2019; --ink2:#5a4a3e; --muted:#8b786a; --line:rgba(43,32,25,.14); --accent:#b0512b; --pain:#d4482a; --cause:#7c8a52; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 "DM Sans", system-ui, sans-serif; -webkit-font-smoothing:antialiased; }
+  h1,h2,h3 { font-family:"Fraunces", Georgia, serif; font-weight:500; letter-spacing:-.02em; line-height:1.1; margin:0; }
+  h1 { font-size:clamp(2.4rem,5vw,4rem); }
+  h2 { font-size:clamp(1.7rem,3vw,2.5rem); margin-bottom:.6rem; }
+  h3 { font-size:1.3rem; margin-bottom:.4rem; }
+  p { margin:0 0 1em; color:var(--ink2); max-width:62ch; }
+  a { color:var(--accent); }
+  .wrap { width:min(1240px,100% - 48px); margin-inline:auto; }
+  header.top { padding:72px 0 40px; border-bottom:1px solid var(--line); }
+  .kicker { color:var(--accent); font-weight:600; font-size:.9rem; margin-bottom:1rem; }
+  section { padding:64px 0; border-bottom:1px solid var(--line); }
+  .lead { font-size:1.15rem; }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+  .grid3 { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+  .grid4 { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
+  .card { background:var(--surface); border:1px solid var(--line); border-radius:22px; padding:26px; }
+  .card p:last-child { margin-bottom:0; }
+  .tag { display:inline-block; font-size:.75rem; font-weight:600; padding:4px 10px; border-radius:999px; background:var(--bg2); color:var(--ink2); margin:0 6px 8px 0; }
+  .tag.ok { background:#e3e7d3; color:#4d5a2a; } .tag.no { background:#f3d9cf; color:#8f3519; }
+  ul.clean { padding-left:1.1em; margin:.4em 0 1em; color:var(--ink2); } ul.clean li { margin:.25em 0; }
+  figure { margin:0; }
+  figure img { width:100%; display:block; border-radius:18px; background:var(--bg); }
+  figcaption { font-size:.85rem; color:var(--muted); margin-top:8px; }
+  .look { margin-top:40px; }
+  .look-head { display:flex; justify-content:space-between; align-items:baseline; gap:24px; margin-bottom:14px; flex-wrap:wrap; }
+  .look-head p { margin:0; }
+  .pick { font-size:.8rem; font-weight:600; color:var(--accent); }
+  .story { counter-reset:s; }
+  .step { display:grid; grid-template-columns:120px 1fr; gap:20px; padding:22px 0; border-top:1px solid var(--line); }
+  .step-n { font-family:"Fraunces",serif; font-size:2.4rem; color:var(--accent); line-height:1; }
+  .step dl { display:grid; grid-template-columns:140px 1fr; gap:4px 16px; margin:10px 0 0; font-size:.92rem; }
+  .step dt { color:var(--muted); } .step dd { margin:0; color:var(--ink2); }
+  .swatches { display:flex; gap:10px; flex-wrap:wrap; margin-top:12px; }
+  .sw { display:flex; align-items:center; gap:8px; font-size:.85rem; color:var(--ink2); }
+  .sw i { width:22px; height:22px; border-radius:50%; display:inline-block; border:1px solid var(--line); }
+  .compare { position:relative; }
+  .note { background:var(--surface); border-left:3px solid var(--accent); padding:14px 18px; border-radius:0 14px 14px 0; color:var(--ink2); margin:18px 0; max-width:75ch; }
+  table { width:100%; border-collapse:collapse; font-size:.92rem; }
+  th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { font-weight:600; color:var(--muted); font-size:.8rem; text-transform:uppercase; letter-spacing:.04em; }
+  .decide { background:var(--ink); color:var(--bg); border-radius:28px; padding:40px; }
+  .decide h2 { color:var(--bg); } .decide p, .decide li { color:rgba(242,233,221,.8); }
+  footer { padding:40px 0 80px; font-size:.85rem; color:var(--muted); }
+  @media (max-width:900px){ .grid2,.grid3{grid-template-columns:1fr} .grid4{grid-template-columns:1fr 1fr} .step{grid-template-columns:1fr} .step dl{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <p class="kicker">Knæeksperten · 3D reference board · to approve before building the web scene</p>
+    <h1>An anatomically correct body<br>that shows <em style="color:var(--accent)">why</em> the knee hurts.</h1>
+    <p class="lead" style="margin-top:1.4rem">Everything below is rendered in Blender from real anatomical scan data, not a hand-made mannequin. Pick a material look, check the story, and then I build it into the website as an interactive scroll scene.</p>
+  </div>
+</header>
+
+<!-- ===== SOURCE ===== -->
+<section>
+  <div class="wrap">
+    <h2>1. What the model is based on</h2>
+    <div class="grid2" style="margin-top:24px">
+      <div class="card">
+        <span class="tag ok">Used now</span><span class="tag ok">Free for commercial use</span>
+        <h3>BodyParts3D (DBCLS, Japan)</h3>
+        <p>A research-grade 3D atlas built from medical imaging data of an adult male by the Database Center for Life Science. Each structure is a separate mesh named with its official anatomical term (FMA ontology). Licence: <strong>CC BY 4.0</strong>. Commercial use is fine; we just credit them in the footer.</p>
+        <ul class="clean">
+          <li><strong>Used in the scene:</strong> skin, the full skeleton (~200 bones), 70 muscles of the hips, legs and lower back: quadriceps, hamstrings, glutes, TFL + IT band, adductors, calf, shin and foot muscles, psoas.</li>
+          <li><strong>~950,000 triangles</strong> as rendered. That gets reduced for the web (see section 4).</li>
+        </ul>
+        <p><a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html" target="_blank" rel="noopener">dbarchive.biosciencedbc.jp/en/bodyparts3d</a></p>
+      </div>
+      <div class="card">
+        <span class="tag no">Missing</span>
+        <h3>The inside of the knee joint</h3>
+        <p>BodyParts3D has <strong>no menisci, cruciate ligaments (ACL/PCL), collateral ligaments or cartilage</strong>. For a close-up "inside the knee" moment (e.g. explaining his own meniscus injury), we'd add a dedicated knee model:</p>
+        <ul class="clean">
+          <li><a href="https://www.cgtrader.com/3d-models/science/medical/human-knee-bones-and-meniscus" target="_blank" rel="noopener">CGTrader: knee bones + menisci + cartilage</a>, about $5</li>
+          <li><a href="https://www.cgtrader.com/3d-models/character/anatomy/knee-joint-with-muscles" target="_blank" rel="noopener">CGTrader: knee joint with muscles</a>, about $40, app/web licence</li>
+          <li><a href="https://github.com/Z-Anatomy/Models-of-human-anatomy" target="_blank" rel="noopener">Z-Anatomy</a>, a cleaned-up Blender version of the same data. CC BY-SA, so changed models must stay open.</li>
+        </ul>
+        <p>I haven't verified these yet. I'd buy or check one only if we want the knee-joint scene.</p>
+      </div>
+    </div>
+    <div class="note"><strong>Accuracy:</strong> the geometry is real anatomy. The <em>story</em> (which pain links to which cause) is Caspar's expertise, and he must sign off on every highlighted connection before this goes live.</div>
+  </div>
+</section>
+
+<!-- ===== STYLE REFERENCES ===== -->
+<section>
+  <div class="wrap">
+    <h2>2. What the look borrows from</h2>
+    <p>The goal is to look like a premium medical-education product, but warm and calm instead of clinical blue.</p>
+    <div class="grid3" style="margin-top:24px">
+      <div class="card"><h3>BioDigital Human / Complete Anatomy</h3><p>Isolated body systems, a translucent skin "shell", one structure in focus while the rest recedes. That's the professional anatomy-app language patients half-recognise.</p><p><a href="https://www.biodigital.com" target="_blank" rel="noopener">biodigital.com</a> · <a href="https://3d4medical.com" target="_blank" rel="noopener">3d4medical.com</a></p></div>
+      <div class="card"><h3>Scroll-driven product pages</h3><p>The camera moves as you scroll and the text changes in step: the Apple product-page pattern. The visitor never has to learn controls. Scrolling <em>is</em> the interaction, which keeps it simple (your UX point).</p></div>
+      <div class="card"><h3>The site's "Varm" mood</h3><p>Sand background, terracotta for pain, muted olive/sage for "where the cause may be". The 3D uses exactly the website's palette, so it feels part of the page rather than pasted in.</p>
+        <div class="swatches"><span class="sw"><i style="background:#f2e9dd"></i>Sand</span><span class="sw"><i style="background:#d4482a"></i>Pain</span><span class="sw"><i style="background:#7c8a52"></i>Cause</span><span class="sw"><i style="background:#efe3d1"></i>Bone</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== LOOKS ===== -->
+<section>
+  <div class="wrap">
+    <h2>3. Three material looks, same four story steps</h2>
+    <p>Each row is one material treatment. Each column is one step of the scroll story on the site. Notice the painful knee is <strong>magnified ~30%</strong> in step 1. It swells under a soft "lens", then relaxes as the story zooms out.</p>
+
+    <div class="look">
+      <div class="look-head"><h3>A · Porcelæn</h3><p>Glass skin shell, ivory bones, terracotta satin muscles. Rich and detailed: it reads as "anatomy". <span class="pick">My pick for the most impressive look</span></p></div>
+      <div class="grid4">
+        <figure><img src="img/porcelain_1-knee.jpg" alt="" loading="lazy"><figcaption>1 · The knee hurts (magnified)</figcaption></figure>
+        <figure><img src="img/porcelain_2-chain.jpg" alt="" loading="lazy"><figcaption>2 · Caught between hip and foot</figcaption></figure>
+        <figure><img src="img/porcelain_3-ankle.jpg" alt="" loading="lazy"><figcaption>3 · The old ankle sprain</figcaption></figure>
+        <figure><img src="img/porcelain_4-whole.jpg" alt="" loading="lazy"><figcaption>4 · The whole chain</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="look">
+      <div class="look-head"><h3>B · Ler</h3><p>Monochrome clay sculpture, no skin. The most calm and "art object"; only the glow carries colour. Least clinical, least gory.</p></div>
+      <div class="grid4">
+        <figure><img src="img/clay_1-knee.jpg" alt="" loading="lazy"><figcaption>1 · The knee hurts</figcaption></figure>
+        <figure><img src="img/clay_2-chain.jpg" alt="" loading="lazy"><figcaption>2 · Caught between hip and foot</figcaption></figure>
+        <figure><img src="img/clay_3-ankle.jpg" alt="" loading="lazy"><figcaption>3 · The old ankle sprain</figcaption></figure>
+        <figure><img src="img/clay_4-whole.jpg" alt="" loading="lazy"><figcaption>4 · The whole chain</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="look">
+      <div class="look-head"><h3>C · Lys røntgen</h3><p>Visible skin, skeleton inside, muscles ghosted. Only the muscles in the story chain become solid. Clearest storytelling: you see exactly what's involved.</p></div>
+      <div class="grid4">
+        <figure><img src="img/xray_1-knee.jpg" alt="" loading="lazy"><figcaption>1 · The knee hurts</figcaption></figure>
+        <figure><img src="img/xray_2-chain.jpg" alt="" loading="lazy"><figcaption>2 · Caught between hip and foot</figcaption></figure>
+        <figure><img src="img/xray_3-ankle.jpg" alt="" loading="lazy"><figcaption>3 · The old ankle sprain</figcaption></figure>
+        <figure><img src="img/xray_4-whole.jpg" alt="" loading="lazy"><figcaption>4 · The whole chain</figcaption></figure>
+      </div>
+    </div>
+    <div class="note">These are quick studies (about 1 second per render), not final art. Lighting, depth of field, soft shadow and a subtle animated pulse are planned for the final.</div>
+  </div>
+</section>
+
+<!-- ===== STORY ===== -->
+<section>
+  <div class="wrap story">
+    <h2>4. The scroll story &amp; how it moves</h2>
+    <p>Same four steps as the current prototype, now with real anatomy. Between steps, the camera glides (no cuts) and the highlights fade in and out.</p>
+    <div class="step"><span class="step-n">01</span><div><h3>"Det er her, du mærker det."</h3>
+      <dl><dt>Camera</dt><dd>Close on the right knee, slight 3/4 angle from the front.</dd><dt>Highlight</dt><dd>Red glow on the knee. The knee <strong>swells ~30%</strong> under a soft lens, then pulses gently like a heartbeat.</dd></dl></div></div>
+    <div class="step"><span class="step-n">02</span><div><h3>"Knæet sidder i klemme."</h3>
+      <dl><dt>Camera</dt><dd>Pulls back and swings to the side, so the hip–knee–ankle line reads as one chain.</dd><dt>Highlight</dt><dd>Knee stays red. Hip (glute med / TFL / IT band) and ankle light up in sage.</dd></dl></div></div>
+    <div class="step"><span class="step-n">03</span><div><h3>"En gammel skade kan stadig tale."</h3>
+      <dl><dt>Camera</dt><dd>Drops low to the ankle and foot.</dd><dt>Highlight</dt><dd>The ankle becomes the main glow, with a pulse travelling up the shin into the knee.</dd></dl></div></div>
+    <div class="step"><span class="step-n">04</span><div><h3>"Derfor undersøger jeg hele dig."</h3>
+      <dl><dt>Camera</dt><dd>Full body, slow orbit.</dd><dt>Highlight</dt><dd>All links on at once (knee, hip, foot, lower back), then the booking button.</dd></dl></div></div>
+  </div>
+</section>
+
+<!-- ===== WEB PLAN ===== -->
+<section>
+  <div class="wrap">
+    <h2>5. How it gets onto the website</h2>
+    <table>
+      <tr><th>Step</th><th>What</th><th>Why</th></tr>
+      <tr><td>Blender → glTF</td><td>Export the cleaned scene as <code>.glb</code>, reduced from ~950k to ~150–250k triangles and compressed (Draco/meshopt).</td><td>About 3–6 MB, which loads in a second or two after the hero.</td></tr>
+      <tr><td>Real-time shader</td><td>The glow hotspots and the "magnifying lens" are math in the shader, so the same effect you see here runs live in the browser and animates smoothly between steps.</td><td>No video files. It reacts to scroll and stays sharp on any screen.</td></tr>
+      <tr><td>Fallback</td><td>Older phones get these exact Blender renders as still images (or a short video) per step.</td><td>Nobody gets a broken or slow page.</td></tr>
+      <tr><td>Credits</td><td>"Anatomy: BodyParts3D, © DBCLS, CC BY 4.0" in the footer.</td><td>Required by the licence.</td></tr>
+    </table>
+  </div>
+</section>
+
+<section style="border:0">
+  <div class="wrap">
+    <div class="decide">
+      <h2>What I need from you</h2>
+      <ul class="clean">
+        <li><strong>Which look:</strong> A Porcelæn, B Ler, C Lys røntgen, or a mix (e.g. A's muscles with C's visible skin)?</li>
+        <li><strong>The knee-joint close-up:</strong> worth adding a dedicated knee model with menisci and ligaments? It ties in well with Caspar's own meniscus story.</li>
+        <li><strong>The story links</strong> (knee ↔ hip ↔ ankle ↔ lower back): fine as a prototype, to be checked by Caspar on Wednesday.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">Anatomy data: BodyParts3D, © The Database Center for Life Science, licensed under CC Attribution 4.0 International. Renders: Blender 5.3 (EEVEE).</div></footer>
+</body>
+</html>

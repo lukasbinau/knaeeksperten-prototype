@@ -1,0 +1,1377 @@
+[
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ1423.obj",
+  "name": "Right iliotibial tract",
+  "role": "focus_hip:muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ1423M.obj",
+  "name": "Left iliotibial tract",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ1431.obj",
+  "name": "Right psoas major",
+  "role": "focus_back:muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ1431M.obj",
+  "name": "Left psoas major",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ2772.obj",
+  "name": "Hyoid bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ2810.obj",
+  "name": "Skin",
+  "role": "skin"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3152.obj",
+  "name": "Right hip bone",
+  "role": "focus_hip:bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3154.obj",
+  "name": "Tenth thoracic vertebra",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3155.obj",
+  "name": "Eleventh thoracic vertebra",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3156.obj",
+  "name": "Twelfth thoracic vertebra",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3157.obj",
+  "name": "First lumbar vertebra",
+  "role": "focus_back:bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3158.obj",
+  "name": "First thoracic vertebra",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3159.obj",
+  "name": "Second lumbar vertebra",
+  "role": "focus_back:bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3160.obj",
+  "name": "Second thoracic vertebra",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3161.obj",
+  "name": "Third cervical vertebra",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3162.obj",
+  "name": "Third lumbar vertebra",
+  "role": "focus_back:bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3163.obj",
+  "name": "Third thoracic vertebra",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3164.obj",
+  "name": "Fourth cervical vertebra",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3165.obj",
+  "name": "Fourth lumbar vertebra",
+  "role": "focus_back:bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3166.obj",
+  "name": "Fourth thoracic vertebra",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3167.obj",
+  "name": "Fifth cervical vertebra",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3168.obj",
+  "name": "Fifth lumbar vertebra",
+  "role": "focus_back:bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3169.obj",
+  "name": "Fifth thoracic vertebra",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3170.obj",
+  "name": "Sixth cervical vertebra",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3171.obj",
+  "name": "Sixth thoracic vertebra",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3172.obj",
+  "name": "Seventh cervical vertebra",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3173.obj",
+  "name": "Seventh thoracic vertebra",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3174.obj",
+  "name": "Eighth thoracic vertebra",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3175.obj",
+  "name": "Ninth thoracic vertebra",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3178.obj",
+  "name": "Body of sternum",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3179.obj",
+  "name": "Distal phalanx of left second toe",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3180.obj",
+  "name": "Distal phalanx of left third toe",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3181.obj",
+  "name": "Distal phalanx of left fourth toe",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3182.obj",
+  "name": "Distal phalanx of left big toe",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3183.obj",
+  "name": "Distal phalanx of left index finger",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3184.obj",
+  "name": "Distal phalanx of left little finger",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3185.obj",
+  "name": "Distal phalanx of left little toe",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3186.obj",
+  "name": "Distal phalanx of left middle finger",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3187.obj",
+  "name": "Distal phalanx of left ring finger",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3188.obj",
+  "name": "Distal phalanx of left thumb",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3189.obj",
+  "name": "Distal phalanx of right second toe",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3190.obj",
+  "name": "Distal phalanx of right third toe",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3191.obj",
+  "name": "Distal phalanx of right fourth toe",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3192.obj",
+  "name": "Distal phalanx of right big toe",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3193.obj",
+  "name": "Distal phalanx of right index finger",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3194.obj",
+  "name": "Distal phalanx of right little finger",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3195.obj",
+  "name": "Distal phalanx of right little toe",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3196.obj",
+  "name": "Distal phalanx of right middle finger",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3197.obj",
+  "name": "Distal phalanx of right ring finger",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3198.obj",
+  "name": "Distal phalanx of right thumb",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3200.obj",
+  "name": "Frontal bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3225.obj",
+  "name": "Left tenth rib",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3226.obj",
+  "name": "Left eleventh rib",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3227.obj",
+  "name": "Left twelfth rib",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3228.obj",
+  "name": "Left first rib",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3229.obj",
+  "name": "Left second rib",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3230.obj",
+  "name": "Left third rib",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3231.obj",
+  "name": "Left fourth rib",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3232.obj",
+  "name": "Left fifth rib",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3233.obj",
+  "name": "Left sixth rib",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3234.obj",
+  "name": "Left seventh rib",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3235.obj",
+  "name": "Left eighth rib",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3236.obj",
+  "name": "Left ninth rib",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3237.obj",
+  "name": "Left clavicle",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3240.obj",
+  "name": "Left first metacarpal bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3241.obj",
+  "name": "Left first metatarsal bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3243.obj",
+  "name": "Left second metacarpal bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3244.obj",
+  "name": "Left second metatarsal bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3246.obj",
+  "name": "Left third metacarpal bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3247.obj",
+  "name": "Left third metatarsal bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3249.obj",
+  "name": "Left fourth metacarpal bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3250.obj",
+  "name": "Left fourth metatarsal bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3252.obj",
+  "name": "Left fifth metacarpal bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3253.obj",
+  "name": "Left fifth metatarsal bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3256.obj",
+  "name": "Left calcaneus",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3258.obj",
+  "name": "Left cuboid bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3259.obj",
+  "name": "Left femur",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3260.obj",
+  "name": "Left fibula",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3262.obj",
+  "name": "Left humerus",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3264.obj",
+  "name": "Left intermediate cuneiform bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3265.obj",
+  "name": "Left lacrimal bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3267.obj",
+  "name": "Left lateral cuneiform bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3269.obj",
+  "name": "Left maxilla",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3271.obj",
+  "name": "Left medial cuneiform bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3272.obj",
+  "name": "Left nasal bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3273.obj",
+  "name": "Left palatine bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3274.obj",
+  "name": "Left parietal bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3275.obj",
+  "name": "Left patella",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3277.obj",
+  "name": "Left radius",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3279.obj",
+  "name": "Left scapula",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3280.obj",
+  "name": "Left talus",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3281.obj",
+  "name": "Left temporal bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3282.obj",
+  "name": "Left tibia",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3286.obj",
+  "name": "Left ulna",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3287.obj",
+  "name": "Left zygomatic bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3288.obj",
+  "name": "Left hip bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3289.obj",
+  "name": "Mandible",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3291.obj",
+  "name": "Middle phalanx of left ring finger",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3292.obj",
+  "name": "Middle phalanx of right ring finger",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3293.obj",
+  "name": "Middle phalanx of left second toe",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3294.obj",
+  "name": "Middle phalanx of left third toe",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3295.obj",
+  "name": "Middle phalanx of left fourth toe",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3296.obj",
+  "name": "Middle phalanx of left index finger",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3297.obj",
+  "name": "Middle phalanx of left little finger",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3298.obj",
+  "name": "Middle phalanx of left little toe",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3299.obj",
+  "name": "Middle phalanx of left middle finger",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3300.obj",
+  "name": "Middle phalanx of right second toe",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3301.obj",
+  "name": "Middle phalanx of right third toe",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3302.obj",
+  "name": "Middle phalanx of right fourth toe",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3303.obj",
+  "name": "Middle phalanx of right index finger",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3304.obj",
+  "name": "Middle phalanx of right little finger",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3305.obj",
+  "name": "Middle phalanx of right little toe",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3306.obj",
+  "name": "Middle phalanx of right middle finger",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3307.obj",
+  "name": "Navicular bone of left foot",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3308.obj",
+  "name": "Navicular bone of right foot",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3309.obj",
+  "name": "Occipital bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3310.obj",
+  "name": "Proximal phalanx of right big toe",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3311.obj",
+  "name": "Proximal phalanx of left third toe",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3312.obj",
+  "name": "Proximal phalanx of left fourth toe",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3313.obj",
+  "name": "Proximal phalanx of left index finger",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3314.obj",
+  "name": "Proximal phalanx of left little finger",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3315.obj",
+  "name": "Proximal phalanx of left little toe",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3316.obj",
+  "name": "Proximal phalanx of left middle finger",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3317.obj",
+  "name": "Proximal phalanx of left ring finger",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3318.obj",
+  "name": "Proximal phalanx of left thumb",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3319.obj",
+  "name": "Proximal phalanx of right second toe",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3320.obj",
+  "name": "Proximal phalanx of right third toe",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3321.obj",
+  "name": "Proximal phalanx of right fourth toe",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3322.obj",
+  "name": "Proximal phalanx of right index finger",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3323.obj",
+  "name": "Proximal phalanx of right little finger",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3324.obj",
+  "name": "Proximal phalanx of right little toe",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3325.obj",
+  "name": "Proximal phalanx of right middle finger",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3326.obj",
+  "name": "Proximal phalanx of right ring finger",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3327.obj",
+  "name": "Proximal phalanx of right thumb",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3328.obj",
+  "name": "Proximal phalanx of left second toe",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3329.obj",
+  "name": "Proximal phalanx of left big toe",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3330.obj",
+  "name": "Right tenth rib",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3331.obj",
+  "name": "Right eleventh rib",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3332.obj",
+  "name": "Right twelfth rib",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3334.obj",
+  "name": "Right first rib",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3336.obj",
+  "name": "Right second rib",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3338.obj",
+  "name": "Right third rib",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3340.obj",
+  "name": "Right fourth rib",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3342.obj",
+  "name": "Right fifth rib",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3344.obj",
+  "name": "Right sixth rib",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3346.obj",
+  "name": "Right seventh rib",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3347.obj",
+  "name": "Right eighth rib",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3348.obj",
+  "name": "Right ninth rib",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3349.obj",
+  "name": "Right radius",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3350.obj",
+  "name": "Right first metacarpal bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3351.obj",
+  "name": "Right first metatarsal bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3352.obj",
+  "name": "Right second metacarpal bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3353.obj",
+  "name": "Right second metatarsal bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3354.obj",
+  "name": "Right third metacarpal bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3355.obj",
+  "name": "Right third metatarsal bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3356.obj",
+  "name": "Right fourth metacarpal bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3357.obj",
+  "name": "Right fourth metatarsal bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3358.obj",
+  "name": "Right fifth metacarpal bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3359.obj",
+  "name": "Right fifth metatarsal bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3360.obj",
+  "name": "Right calcaneus",
+  "role": "focus_foot:bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3362.obj",
+  "name": "Right clavicle",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3364.obj",
+  "name": "Right cuboid bone",
+  "role": "focus_foot:bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3365.obj",
+  "name": "Right femur",
+  "role": "focus_knee:bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3366.obj",
+  "name": "Right fibula",
+  "role": "focus_knee:bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3368.obj",
+  "name": "Right humerus",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3370.obj",
+  "name": "Right intermediate cuneiform bone",
+  "role": "focus_foot:bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3371.obj",
+  "name": "Right lacrimal bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3373.obj",
+  "name": "Right lateral cuneiform bone",
+  "role": "focus_foot:bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3375.obj",
+  "name": "Right maxilla",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3377.obj",
+  "name": "Right medial cuneiform bone",
+  "role": "focus_foot:bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3378.obj",
+  "name": "Right nasal bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3379.obj",
+  "name": "Right palatine bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3380.obj",
+  "name": "Right parietal bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3381.obj",
+  "name": "Right patella",
+  "role": "focus_knee:bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3384.obj",
+  "name": "Right scapula",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3385.obj",
+  "name": "Right talus",
+  "role": "focus_foot:bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3386.obj",
+  "name": "Right temporal bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3387.obj",
+  "name": "Right tibia",
+  "role": "focus_knee:bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3391.obj",
+  "name": "Right ulna",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3392.obj",
+  "name": "Right zygomatic bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3393.obj",
+  "name": "Sacrum",
+  "role": "focus_back:bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/partof_BP3D_4.0_obj_99/FJ3394.obj",
+  "name": "Sphenoid bone",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1394.obj",
+  "name": "Lateral head of right gastrocnemius",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1394M.obj",
+  "name": "Lateral head of left gastrocnemius",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1395.obj",
+  "name": "Long head of right biceps femoris",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1395M.obj",
+  "name": "Long head of left biceps femoris",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1397.obj",
+  "name": "Medial head of right gastrocnemius",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1397M.obj",
+  "name": "Medial head of left gastrocnemius",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1401.obj",
+  "name": "Right adductor brevis",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1401M.obj",
+  "name": "Left adductor brevis",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1402.obj",
+  "name": "Right adductor longus",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1402M.obj",
+  "name": "Left adductor longus",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1403.obj",
+  "name": "Right adductor magnus",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1403M.obj",
+  "name": "Left adductor magnus",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1406.obj",
+  "name": "Right extensor digitorum longus",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1406M.obj",
+  "name": "Left extensor digitorum longus",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1408.obj",
+  "name": "Right extensor hallucis longus",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1408M.obj",
+  "name": "Left extensor hallucis longus",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1409.obj",
+  "name": "Right fibularis brevis",
+  "role": "focus_foot:muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1409M.obj",
+  "name": "Left fibularis brevis",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1410.obj",
+  "name": "Right fibularis longus",
+  "role": "focus_foot:muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1410M.obj",
+  "name": "Left fibularis longus",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1411.obj",
+  "name": "Right fibularis tertius",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1411M.obj",
+  "name": "Left fibularis tertius",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1414.obj",
+  "name": "Right flexor digitorum longus",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1414M.obj",
+  "name": "Left flexor digitorum longus",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1415.obj",
+  "name": "Right flexor hallucis longus",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1415M.obj",
+  "name": "Left flexor hallucis longus",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1418.obj",
+  "name": "Right gluteus maximus",
+  "role": "focus_hip:muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1418M.obj",
+  "name": "Left gluteus maximus",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1419.obj",
+  "name": "Right gluteus medius",
+  "role": "focus_hip:muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1419M.obj",
+  "name": "Left gluteus medius",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1420.obj",
+  "name": "Right gluteus minimus",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1420M.obj",
+  "name": "Left gluteus minimus",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1421.obj",
+  "name": "Right gracilis",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1421M.obj",
+  "name": "Left gracilis",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1422.obj",
+  "name": "Right iliacus",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1422M.obj",
+  "name": "Left iliacus",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1427.obj",
+  "name": "Right pectineus",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1427M.obj",
+  "name": "Left pectineus",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1429.obj",
+  "name": "Right plantaris",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1429M.obj",
+  "name": "Left plantaris",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1430.obj",
+  "name": "Right popliteus",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1430M.obj",
+  "name": "Left popliteus",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1433.obj",
+  "name": "Right rectus femoris",
+  "role": "focus_knee:muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1433M.obj",
+  "name": "Left rectus femoris",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1434.obj",
+  "name": "Right sartorius",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1434M.obj",
+  "name": "Left sartorius",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1435.obj",
+  "name": "Right semimembranosus",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1435M.obj",
+  "name": "Left semimembranosus",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1436.obj",
+  "name": "Right semitendinosus",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1436M.obj",
+  "name": "Left semitendinosus",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1437.obj",
+  "name": "Right soleus",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1437M.obj",
+  "name": "Left soleus",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1438.obj",
+  "name": "Right tensor fasciae latae",
+  "role": "focus_hip:muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1438M.obj",
+  "name": "Left tensor fasciae latae",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1439.obj",
+  "name": "Right tibialis anterior",
+  "role": "focus_foot:muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1439M.obj",
+  "name": "Left tibialis anterior",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1440.obj",
+  "name": "Right tibialis posterior",
+  "role": "focus_foot:muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1440M.obj",
+  "name": "Left tibialis posterior",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1441.obj",
+  "name": "Right vastus intermedius",
+  "role": "focus_knee:muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1441M.obj",
+  "name": "Left vastus intermedius",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1442.obj",
+  "name": "Right vastus lateralis",
+  "role": "focus_knee:muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1442M.obj",
+  "name": "Left vastus lateralis",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1443.obj",
+  "name": "Right vastus medialis",
+  "role": "focus_knee:muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1443M.obj",
+  "name": "Left vastus medialis",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1444.obj",
+  "name": "Short head of right biceps femoris",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1444M.obj",
+  "name": "Short head of left biceps femoris",
+  "role": "muscle"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1472.obj",
+  "name": "Right extensor carpi ulnaris",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1472M.obj",
+  "name": "Left extensor carpi ulnaris",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1473.obj",
+  "name": "Humeral head of right flexor carpi ulnaris",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1473M.obj",
+  "name": "Humeral head of left flexor carpi ulnaris",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1504.obj",
+  "name": "Right subscapularis",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1504M.obj",
+  "name": "Left subscapularis",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1516.obj",
+  "name": "Ulnar head of right pronator teres",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1516M.obj",
+  "name": "Ulnar head of left pronator teres",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1518.obj",
+  "name": "Ulnar head of right flexor carpi ulnaris",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1518M.obj",
+  "name": "Ulnar head of left flexor carpi ulnaris",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1559.obj",
+  "name": "Left geniohyoid",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1562.obj",
+  "name": "Left mylohyoid",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1565.obj",
+  "name": "Left omohyoid",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1574.obj",
+  "name": "Left sternohyoid",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1576.obj",
+  "name": "Left stylohyoid",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1577.obj",
+  "name": "Left thyrohyoid",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1580.obj",
+  "name": "Right geniohyoid",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1583.obj",
+  "name": "Right mylohyoid",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1586.obj",
+  "name": "Right omohyoid",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1596.obj",
+  "name": "Right sternohyoid",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1598.obj",
+  "name": "Right stylohyoid",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ1599.obj",
+  "name": "Right thyrohyoid",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ2347.obj",
+  "name": "Set of dorsal metacarpal arteries",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ2786.obj",
+  "name": "Left thyrohyoid membrane",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ2804.obj",
+  "name": "Right thyrohyoid membrane",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ3266.obj",
+  "name": "Sesamoid bone of left foot",
+  "role": "bone"
+ },
+ {
+  "file": "source/bodyparts3d/obj/isa_BP3D_4.0_obj_99/FJ3372.obj",
+  "name": "Sesamoid bone of right foot",
+  "role": "bone"
+ }
+]

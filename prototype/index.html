@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="da" data-theme="varm">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Knæeksperten · Caspar Frausing, fysioterapeut med speciale i knæ</title>
+<meta name="description" content="Knæsmerter? Årsagen sidder ofte et andet sted. Fysioterapeut Caspar Frausing finder mønstret bag dine smerter. Book 30 min gratis screening på Frederiksberg.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Fraunces:opsz,wght,SOFT@9..144,400..700,100&family=DM+Sans:wght@400;500;600&family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>
+  // apply the chosen prototype theme before first paint (no flash)
+  (function () { try {
+    var t = new URLSearchParams(location.search).get("theme") || localStorage.getItem("ke-theme");
+    if (t) document.documentElement.dataset.theme = t;
+  } catch (e) {} })();
+</script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="styles.css">
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.js", "three/addons/": "./vendor/addons/" } }</script>
+</head>
+<body>
+
+<a class="skip" href="#main" data-en="Skip to content">Spring til indhold</a>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Knæeksperten forside">
+      <img class="brand-logo logo-on-light" src="assets/logo/logo-warm.svg" alt="Knæeksperten" width="2198" height="512">
+      <img class="brand-logo logo-on-dark" src="assets/logo/logo-light.svg" alt="Knæeksperten" width="2198" height="512">
+      <small class="brand-by" data-en="by Caspar Frausing">v/ Caspar Frausing</small>
+    </a>
+    <nav class="nav" aria-label="Hovedmenu">
+      <a href="#metode" data-en="Method">Metode</a>
+      <a href="#knaeproblemer" data-en="Knee problems">Knæproblemer</a>
+      <a href="#caspar" data-en="About Caspar">Om Caspar</a>
+      <a href="#priser" data-en="Prices">Priser</a>
+    </nav>
+    <div class="header-actions">
+      <button class="lang" type="button" aria-label="Skift sprog / Change language"><span data-lang="da">DA</span><span data-lang="en">EN</span></button>
+      <a class="btn btn-primary btn-sm" href="https://ezme.io/c/na/of4I" target="_blank" rel="noopener" data-en="Book free screening">Book gratis screening</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow" data-en="Physiotherapy specialising in knees · Frederiksberg">Fysioterapi med speciale i knæ · Frederiksberg</p>
+      <h1 data-en="Your knee hurts.<br><em>The cause is often somewhere else.</em>">Det gør ondt i knæet.<br><em>Årsagen sidder ofte et andet sted.</em></h1>
+      <p class="lead" data-en="I examine how you move, which muscles work and which don’t, until we find the pattern behind your pain. Then we fix the cause, not just the symptom.">Jeg undersøger, hvordan du bevæger dig, hvilke muskler der arbejder, og hvilke der ikke gør, indtil vi finder mønstret bag dine smerter. Så løser vi årsagen, ikke kun symptomet.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="https://ezme.io/c/na/of4I" target="_blank" rel="noopener"><span data-en="Book a free 30-min screening">Book 30 min gratis screening</span> <span aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="#metode" data-en="See how I work">Se hvordan jeg arbejder</a>
+      </div>
+      <ul class="proof">
+        <li><strong>15+</strong><span data-en="years as a physio">års erfaring som fysioterapeut</span></li>
+        <li><strong>1:1</strong><span data-en="Same therapist every time">Samme behandler hver gang</span></li>
+        <li><strong>150 m</strong><span data-en="from Lindevang Metro">fra Lindevang Metro</span></li>
+      </ul>
+    </div>
+    <figure class="hero-media">
+      <img class="only-ro" src="assets/img/portrait-studio.jpg" alt="Caspar Frausing, fysioterapeut" width="1202" height="1800">
+      <img class="only-varm" src="assets/img/portrait-smile.jpg" alt="Caspar Frausing, fysioterapeut" width="1749" height="1450">
+      <img class="only-praecis" src="assets/img/portrait-bw.jpg" alt="Caspar Frausing, fysioterapeut" width="1285" height="1800">
+      <figcaption>
+        <span class="sig">Caspar Frausing</span>
+        <span data-en="Physiotherapist · knee specialist · osteopathy student">Fysioterapeut · speciale i knæ · osteopatstuderende</span>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ 3D: SLADREHANKEN ============ -->
+<section class="chain" id="metode" aria-labelledby="chain-title">
+  <div class="chain-stage" aria-hidden="true">
+    <canvas id="body3d"></canvas>
+    <div class="chain-labels" id="chain-labels"></div>
+    <div class="chain-poster" id="chain-poster">
+      <img class="on" src="assets/3d/steps/step-1.webp" alt="">
+      <img src="assets/3d/steps/step-2.webp" alt="" loading="lazy">
+      <img src="assets/3d/steps/step-3.webp" alt="" loading="lazy">
+      <img src="assets/3d/steps/step-4.webp" alt="" loading="lazy">
+    </div>
+  </div>
+  <div class="chain-steps">
+    <div class="wrap-narrow">
+      <p class="eyebrow" data-en="The method">Metoden</p>
+      <h2 id="chain-title" class="sr-only" data-en="Why your knee is often the tell-tale">Hvorfor knæet ofte er sladrehanken</h2>
+    </div>
+    <article class="step" data-step="0">
+      <span class="step-n">01</span>
+      <h3 data-en="This is where you feel it.">Det er her, du mærker det.</h3>
+      <p data-en="The knee is often the <em>tell-tale</em>. It’s where the pain shows up, but not necessarily where the problem started.">Knæet er ofte <em>sladrehanken</em>. Det er dér, smerten melder sig, men ikke nødvendigvis dér, problemet startede.</p>
+    </article>
+    <article class="step" data-step="1">
+      <span class="step-n">02</span>
+      <h3 data-en="The knee is caught in the middle.">Knæet sidder i klemme.</h3>
+      <p data-en="The knee sits between the hip and the foot. When one of them isn’t doing its job, the knee takes the load.">Knæet sidder mellem hoften og foden. Når en af dem ikke gør sit arbejde, er det knæet, der tager belastningen.</p>
+    </article>
+    <article class="step" data-step="2">
+      <span class="step-n">03</span>
+      <h3 data-en="An old injury can still be talking.">En gammel skade kan stadig tale.</h3>
+      <p data-en="A sprained ankle in a football match 30 years ago can easily be behind knee pain today. The body tensed up to protect itself, and never fully let go.">En forstuvet fod i en fodboldkamp for 30 år siden kan sagtens være årsagen til smerter i knæet i dag. Kroppen spændte op for at beskytte sig og gav aldrig helt slip igen.</p>
+    </article>
+    <article class="step" data-step="3">
+      <span class="step-n">04</span>
+      <h3 data-en="That’s why I examine all of you.">Derfor undersøger jeg hele dig.</h3>
+      <p data-en="I test how you move and which muscles activate, step by step, until the pattern makes sense. Then you get a plan that fits your body.">Jeg tester, hvordan du bevæger dig, og hvilke muskler der aktiveres, trin for trin, indtil mønstret giver mening. Så får du en plan, der passer til din krop.</p>
+      <a class="btn btn-primary" href="https://ezme.io/c/na/of4I" target="_blank" rel="noopener" data-en="Find your cause: book a free screening">Find din årsag: book gratis screening</a>
+    </article>
+  </div>
+</section>
+
+<!-- ============ CONDITIONS ============ -->
+<section class="section conditions" id="knaeproblemer">
+  <div class="wrap">
+    <header class="section-head">
+      <p class="eyebrow" data-en="Does this sound familiar?">Kender du det?</p>
+      <h2 data-en="Most knee problems I see fall into these. Watch me explain each one.">De fleste knæproblemer, jeg ser, hører til her. Se mig forklare dem.</h2>
+    </header>
+    <div class="cond-grid" id="cond-grid"></div>
+    <p class="cond-foot" data-en="Not sure what yours is? That’s exactly what the free screening is for.">Usikker på, hvad dit er? Det er præcis det, den gratis screening er til. <a href="https://ezme.io/c/na/of4I" target="_blank" rel="noopener">Book her →</a></p>
+  </div>
+</section>
+
+<!-- ============ INSIDE THE KNEE (3D close-up) ============ -->
+<section class="section knee" id="inde-i-knaeet">
+  <div class="wrap knee-grid">
+    <div class="knee-stage">
+      <canvas id="knee3d" aria-label="3D-model af knæleddet" role="img"></canvas>
+      <img class="knee-fallback" src="assets/3d/steps/step-1.webp" alt="">
+      <p class="knee-hint" data-en="Drag to turn the knee">Træk for at dreje knæet</p>
+    </div>
+    <div class="knee-copy">
+      <p class="eyebrow" data-en="Inside the knee">Inde i knæet</p>
+      <h2 data-en="Know what you’re feeling.">Forstå, hvad det er, du mærker.</h2>
+      <div class="knee-tabs" role="tablist" aria-label="Strukturer i knæet">
+        <button type="button" role="tab" data-view="menisk" aria-selected="true" data-en="Meniscus">Menisk</button>
+        <button type="button" role="tab" data-view="korsbaand" aria-selected="false" data-en="Cruciate ligaments">Korsbånd</button>
+        <button type="button" role="tab" data-view="ledbaand" aria-selected="false" data-en="Collateral ligaments">Ledbånd</button>
+        <button type="button" role="tab" data-view="knaeskal" aria-selected="false" data-en="Kneecap & tendon">Knæskal & sene</button>
+      </div>
+      <div class="knee-panel" data-panel="menisk">
+        <h3 data-en="The meniscus: the knee’s shock absorber">Menisken: knæets støddæmper</h3>
+        <p data-en="Two crescent-shaped cartilage discs between the thigh bone and the shin bone. A meniscus injury can cause pain, swelling or a feeling that the knee locks. I’ve torn my own meniscus, and I still play football without pain.">To halvmåneformede bruskskiver mellem lårben og skinneben. En meniskskade kan give smerter, hævelse eller en følelse af, at knæet låser. Jeg har selv ødelagt min menisk, og jeg spiller stadig fodbold uden smerter.</p>
+        <button type="button" class="knee-video" data-video="WSpvkcJLe9Q" data-title="Meniskskade" data-en="▶ Watch: after a meniscus injury">▶ Se: efter en meniskskade</button>
+      </div>
+      <div class="knee-panel" data-panel="korsbaand" hidden>
+        <h3 data-en="The cruciate ligaments: the cross in the middle">Korsbåndene: krydset i midten</h3>
+        <p data-en="The anterior and posterior cruciate ligaments cross in the centre of the knee and keep the shin bone in place under the thigh bone, when you twist, land and change direction.">Det forreste og bageste korsbånd krydser hinanden midt i knæet og holder skinnebenet på plads under lårbenet, når du vrider, lander og skifter retning.</p>
+        <button type="button" class="knee-video" data-video="8Hs_yhwwoZ4" data-title="Knæet føles svagt" data-en="▶ Watch: the knee feels weak">▶ Se: knæet føles svagt</button>
+      </div>
+      <div class="knee-panel" data-panel="ledbaand" hidden>
+        <h3 data-en="The collateral ligaments: the side supports">Ledbåndene: støtten fra siderne</h3>
+        <p data-en="The inner and outer collateral ligaments stabilise the knee from the sides. When a knee feels unstable, it’s often about how the muscles around it work together, not just the ligament.">Det indre og ydre ledbånd stabiliserer knæet fra siderne. Når et knæ føles ustabilt, handler det ofte om, hvordan musklerne omkring det arbejder sammen, ikke kun om ledbåndet.</p>
+        <button type="button" class="knee-video" data-video="bGX964wqDwQ" data-title="Klik i knæet" data-en="▶ Watch: clicking in the knee">▶ Se: klik i knæet</button>
+      </div>
+      <div class="knee-panel" data-panel="knaeskal" hidden>
+        <h3 data-en="Kneecap & tendon: pain at the front">Knæskal & sene: smerter foran</h3>
+        <p data-en="The kneecap glides in a groove on the thigh bone and passes the force from the thigh muscles through the patellar tendon. Pain at the front of the knee, for example on stairs, often sits here.">Knæskallen glider i en rille på lårbenet og overfører kraften fra forlåret via knæskalssenen. Smerter foran i knæet, fx på trapper, sidder ofte her.</p>
+        <button type="button" class="knee-video" data-video="53BRW83ui8k" data-title="Patellofemoralt syndrom" data-en="▶ Watch: patellofemoral syndrome">▶ Se: patellofemoralt syndrom</button>
+      </div>
+      <p class="knee-note" data-en="Illustration. Bones from real anatomical data; soft tissue drawn to show placement.">Illustration. Knogler fra rigtige anatomiske data; bløddele tegnet for at vise placeringen.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT CASPAR ============ -->
+<section class="section about" id="caspar">
+  <div class="wrap about-grid">
+    <figure class="about-media">
+      <img src="assets/img/treat-foot.jpg" alt="Caspar undersøger en patients fod og ankel" loading="lazy">
+      <img class="about-media-2" src="assets/img/treat-hip.jpg" alt="Caspar behandler en patients hofte" loading="lazy">
+    </figure>
+    <div class="about-copy">
+      <p class="eyebrow" data-en="Who you’ll meet">Hvem du møder</p>
+      <h2 data-en="I know knee pain from the inside.">Jeg kender knæsmerter indefra.</h2>
+      <p data-en="I played football at a high level for years and have destroyed my own meniscus and have large cartilage lesions. Today I still play football, squash and golf without pain. That experience comes with me into every examination.">Jeg har spillet fodbold på højt plan i mange år og har selv ødelagt min menisk og har store brusklæsioner. I dag spiller jeg stadig fodbold, squash og golf uden smerter. Den erfaring tager jeg med ind i hver undersøgelse.</p>
+      <p data-en="Over 15 years I’ve become more interested in the whole system than the single sore spot. Physiotherapy is the foundation, and osteopathy, acupuncture and kinesiology are tools I use when they make sense.">Gennem 15 år er jeg blevet mere optaget af hele systemet end af det enkelte ømme punkt. Fysioterapien er fundamentet, og osteopati, akupunktur og kinesiologi er redskaber, jeg bruger, når det giver mening.</p>
+      <blockquote data-en="“You meet the same therapist every time. Not a team you have to start over with.”">“Du møder den samme behandler hver gang. Ikke et team, du skal starte forfra med.”</blockquote>
+      <ul class="creds">
+        <li><span data-en="BSc Physiotherapy">P.Ba. i fysioterapi</span></li>
+        <li><span data-en="McKenzie A, B, C">McKenzie A, B, C</span></li>
+        <li><span data-en="Osteopathy student">Osteopatstuderende</span></li>
+        <li><span data-en="Acupuncture & kinesiology">Akupunktur & kinesiologi</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="section process" id="forloeb">
+  <div class="wrap">
+    <header class="section-head">
+      <p class="eyebrow" data-en="How it works">Sådan foregår det</p>
+      <h2 data-en="No more treatments than necessary. First understand the pattern, then a plan you can feel.">Ikke flere behandlinger end nødvendigt. Først forstå mønstret, så en plan, du kan mærke.</h2>
+    </header>
+    <ol class="process-list">
+      <li>
+        <span class="p-n">1</span>
+        <h3 data-en="Free screening · 30 min">Gratis screening · 30 min</h3>
+        <p data-en="We talk about your pain and history, and I do an initial examination. We both find out whether I’m the right person to help you. No obligation.">Vi taler om dine smerter og din historik, og jeg laver en indledende undersøgelse. Vi finder begge ud af, om jeg er den rette til at hjælpe dig. Helt uforpligtende.</p>
+      </li>
+      <li>
+        <span class="p-n">2</span>
+        <h3 data-en="In-depth examination">Dybdegående undersøgelse</h3>
+        <p data-en="I examine the painful area <em>and</em> old injuries, operations and compensation patterns, and start treatment the same day.">Jeg undersøger smerteområdet <em>og</em> gamle skader, operationer og kompensationsmønstre, og starter behandlingen samme dag.</p>
+      </li>
+      <li>
+        <span class="p-n">3</span>
+        <h3 data-en="A plan you can manage yourself">En plan, du selv kan klare</h3>
+        <p data-en="Exercises and habits that fit your everyday life. The goal isn’t for you to keep coming back. It’s for your body to hold when you leave.">Øvelser og vaner, der passer ind i din hverdag. Målet er ikke, at du skal blive ved med at komme. Det er, at kroppen holder, når du går herfra.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ PRICES ============ -->
+<section class="section prices" id="priser">
+  <div class="wrap">
+    <header class="section-head">
+      <p class="eyebrow" data-en="Prices">Priser</p>
+      <h2 data-en="Start with a free screening. Then you decide.">Start med en gratis screening. Så bestemmer du.</h2>
+    </header>
+    <div class="price-grid">
+      <article class="price featured">
+        <p class="price-tag" data-en="Start here">Start her</p>
+        <h3 data-en="Free screening">Gratis screening</h3>
+        <p class="amount">0 kr.</p>
+        <p class="price-desc" data-en="30 min · conversation and initial examination · no obligation">30 min · samtale og indledende undersøgelse · uforpligtende</p>
+        <a class="btn btn-primary" href="https://ezme.io/c/na/of4I" target="_blank" rel="noopener" data-en="Book screening">Book screening</a>
+      </article>
+      <article class="price">
+        <h3 data-en="First consultation">Første konsultation</h3>
+        <p class="amount">1.250 kr.</p>
+        <p class="price-desc" data-en="In-depth assessment of function and cause, plus initial treatment">Dybdegående funktions- og årsagsfinding + indledende behandling</p>
+      </article>
+      <article class="price">
+        <h3 data-en="Follow-up treatment">Opfølgende behandling</h3>
+        <p class="amount">650 kr.</p>
+        <p class="price-desc" data-en="Continued treatment and follow-up on your exercises">Fortsat behandling og opfølgning på dine øvelser</p>
+      </article>
+      <article class="price">
+        <h3 data-en="Package">Pakkeløsning</h3>
+        <p class="amount">3.950 kr.</p>
+        <p class="price-desc" data-en="First consultation + 5 follow-ups · save 550 kr.">1. konsultation + 5 opfølgende · spar 550 kr.</p>
+      </article>
+    </div>
+    <p class="price-note" data-en="Subsidy from ‘danmark’ and many health insurance schemes. Ask your insurer.">Tilskud fra Sygeforsikringen “danmark” og mange sundhedsforsikringer. Spørg dit forsikringsselskab.</p>
+  </div>
+</section>
+
+<!-- ============ REVIEWS (placeholder) ============ -->
+<section class="section reviews">
+  <div class="wrap">
+    <header class="section-head">
+      <p class="eyebrow" data-en="What patients say">Det siger patienterne</p>
+      <h2 data-en="Real reviews go here.">Her kommer rigtige anmeldelser.</h2>
+    </header>
+    <div class="review-grid">
+      <div class="review-slot"><span>★★★★★</span><p data-en="Placeholder: real Google review #1">Pladsholder: rigtig Google-anmeldelse #1</p></div>
+      <div class="review-slot"><span>★★★★★</span><p data-en="Placeholder: real Google review #2">Pladsholder: rigtig Google-anmeldelse #2</p></div>
+      <div class="review-slot"><span>★★★★★</span><p data-en="Placeholder: real Google review #3">Pladsholder: rigtig Google-anmeldelse #3</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="final" id="book">
+  <div class="wrap final-grid">
+    <div>
+      <h2 data-en="Let’s find out what’s really going on.">Lad os finde ud af, hvad der reelt foregår.</h2>
+      <p data-en="30 minutes, free, no obligation. There’s a limited number of screening slots each month.">30 minutter, gratis og uforpligtende. Der er et begrænset antal screeningstider hver måned.</p>
+      <a class="btn btn-primary btn-lg" href="https://ezme.io/c/na/of4I" target="_blank" rel="noopener"><span data-en="Book a free screening">Book gratis screening</span> <span aria-hidden="true">→</span></a>
+      <p class="final-alt"><span data-en="Prefer to talk first? Call">Vil du hellere tale først? Ring på</span> <a href="tel:+4520620694">20 62 06 94</a></p>
+    </div>
+    <img class="final-img" src="assets/img/portrait-arms.jpg" alt="" loading="lazy">
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <img class="footer-logo logo-on-light" src="assets/logo/logo-warm.svg" alt="Knæeksperten" width="2198" height="512" loading="lazy">
+      <img class="footer-logo logo-on-dark" src="assets/logo/logo-light.svg" alt="Knæeksperten" width="2198" height="512" loading="lazy">
+      <p data-en="Physiotherapy specialising in knees, by Caspar Frausing / fysPLUS">Fysioterapi med speciale i knæ v/ Caspar Frausing / fysPLUS</p>
+      <p class="credit">3D anatomy: BodyParts3D, © The Database Center for Life Science, CC BY 4.0</p>
+    </div>
+    <div>
+      <h4 data-en="Clinic">Klinik</h4>
+      <p>Bernhard Bangs Allé 23<br>2000 Frederiksberg<br><span data-en="150 m from Lindevang Metro">150 m fra Lindevang Metro</span></p>
+    </div>
+    <div>
+      <h4 data-en="Contact">Kontakt</h4>
+      <p><a href="tel:+4520620694">20 62 06 94</a><br><a href="mailto:kontakt@fysplus.dk">kontakt@fysplus.dk</a></p>
+    </div>
+    <div>
+      <h4 data-en="Opening hours">Åbningstider</h4>
+      <p data-en="Mon 8.30–16.30<br>Tue 8.30–16.00<br>Wed 8.30–16.30<br>Thu 7.00–15.00">Man 8.30–16.30<br>Tir 8.30–16.00<br>Ons 8.30–16.30<br>Tor 7.00–15.00</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Mobile sticky CTA -->
+<a class="sticky-cta" href="https://ezme.io/c/na/of4I" target="_blank" rel="noopener" data-en="Book a free screening">Book gratis screening</a>
+
+<!-- Video modal -->
+<dialog class="video-modal" id="video-modal">
+  <button class="video-close" type="button" aria-label="Luk">×</button>
+  <div class="video-frame"><iframe id="video-iframe" title="Video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <div class="video-cta">
+    <p id="video-title"></p>
+    <a class="btn btn-primary btn-sm" href="https://ezme.io/c/na/of4I" target="_blank" rel="noopener" data-en="Sounds like me: book a screening">Lyder som mig: book screening</a>
+  </div>
+</dialog>
+
+<!-- Prototype-only controls -->
+<aside class="proto" aria-label="Prototype controls">
+  <span class="proto-label">Prototype · stil</span>
+  <button type="button" data-set-theme="ro">Ro</button>
+  <button type="button" data-set-theme="varm" aria-pressed="true">Varm</button>
+  <button type="button" data-set-theme="praecis">Præcis</button>
+</aside>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
