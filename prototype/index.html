@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="da" data-theme="varm">
+<html lang="da">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,13 +8,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Fraunces:opsz,wght,SOFT@9..144,400..700,100&family=DM+Sans:wght@400;500;600&family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<script>
-  // apply the chosen prototype theme before first paint (no flash)
-  (function () { try {
-    var t = new URLSearchParams(location.search).get("theme") || localStorage.getItem("ke-theme");
-    if (t) document.documentElement.dataset.theme = t;
-  } catch (e) {} })();
-</script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="robots" content="noindex, nofollow">
 <link rel="stylesheet" href="styles.css">
@@ -28,8 +21,7 @@
 <header class="site-header" id="top">
   <div class="wrap header-inner">
     <a class="brand" href="#top" aria-label="Knæeksperten forside">
-      <img class="brand-logo logo-on-light" src="assets/logo/logo-warm.svg" alt="Knæeksperten" width="2198" height="512">
-      <img class="brand-logo logo-on-dark" src="assets/logo/logo-light.svg" alt="Knæeksperten" width="2198" height="512">
+      <img class="brand-logo" src="assets/logo/logo-warm.svg" alt="Knæeksperten" width="2198" height="512">
       <small class="brand-by" data-en="by Caspar Frausing">v/ Caspar Frausing</small>
     </a>
     <nav class="nav" aria-label="Hovedmenu">
@@ -65,9 +57,7 @@
       </ul>
     </div>
     <figure class="hero-media">
-      <img class="only-ro" src="assets/img/portrait-studio.jpg" alt="Caspar Frausing, fysioterapeut" width="1202" height="1800">
-      <img class="only-varm" src="assets/img/portrait-smile.jpg" alt="Caspar Frausing, fysioterapeut" width="1749" height="1450">
-      <img class="only-praecis" src="assets/img/portrait-bw.jpg" alt="Caspar Frausing, fysioterapeut" width="1285" height="1800">
+      <img src="assets/img/portrait-smile.jpg" alt="Caspar Frausing, fysioterapeut" width="1749" height="1450">
       <figcaption>
         <span class="sig">Caspar Frausing</span>
         <span data-en="Physiotherapist · knee specialist · osteopathy student">Fysioterapeut · speciale i knæ · osteopatstuderende</span>
@@ -76,44 +66,52 @@
   </div>
 </section>
 
-<!-- ============ 3D: SLADREHANKEN ============ -->
+<!-- ============ 3D: SLADREHANKEN (pinned scroll story) ============ -->
 <section class="chain" id="metode" aria-labelledby="chain-title">
-  <div class="chain-stage" aria-hidden="true">
-    <canvas id="body3d"></canvas>
-    <div class="chain-labels" id="chain-labels"></div>
-    <div class="chain-poster" id="chain-poster">
-      <img class="on" src="assets/3d/steps/step-1.webp" alt="">
-      <img src="assets/3d/steps/step-2.webp" alt="" loading="lazy">
-      <img src="assets/3d/steps/step-3.webp" alt="" loading="lazy">
-      <img src="assets/3d/steps/step-4.webp" alt="" loading="lazy">
-    </div>
-  </div>
-  <div class="chain-steps">
-    <div class="wrap-narrow">
+  <div class="chain-pin">
+    <div class="chain-ui">
       <p class="eyebrow" data-en="The method">Metoden</p>
       <h2 id="chain-title" class="sr-only" data-en="Why your knee is often the tell-tale">Hvorfor knæet ofte er sladrehanken</h2>
+      <ol class="chain-progress" aria-label="Trin i forklaringen">
+        <li><button type="button" data-goto="0" aria-current="step"><span class="cp-n">1</span><span class="cp-label" data-en="The pain">Smerten</span><span class="cp-bar"><i></i></span></button></li>
+        <li><button type="button" data-goto="1"><span class="cp-n">2</span><span class="cp-label" data-en="Caught">I klemme</span><span class="cp-bar"><i></i></span></button></li>
+        <li><button type="button" data-goto="2"><span class="cp-n">3</span><span class="cp-label" data-en="The past">Fortiden</span><span class="cp-bar"><i></i></span></button></li>
+        <li><button type="button" data-goto="3"><span class="cp-n">4</span><span class="cp-label" data-en="All of you">Hele dig</span><span class="cp-bar"><i></i></span></button></li>
+      </ol>
+      <div class="chain-texts" aria-live="polite">
+        <article class="step active" data-step="0">
+          <h3 data-en="This is where you feel it.">Det er her, du mærker det.</h3>
+          <p class="long" data-en="The knee is often the <em>tell-tale</em>. It’s where the pain shows up, but not necessarily where the problem started.">Knæet er ofte <em>sladrehanken</em>. Det er dér, smerten melder sig, men ikke nødvendigvis dér, problemet startede.</p>
+          <p class="short" data-en="The knee is often the <em>tell-tale</em>: the pain shows up here, but may have started elsewhere.">Knæet er ofte <em>sladrehanken</em>: smerten melder sig her, men startede måske et andet sted.</p>
+        </article>
+        <article class="step" data-step="1">
+          <h3 data-en="The knee is caught in the middle.">Knæet sidder i klemme.</h3>
+          <p class="long" data-en="The knee sits between the hip and the foot. When one of them isn’t doing its job, the knee takes the load.">Knæet sidder mellem hoften og foden. Når en af dem ikke gør sit arbejde, er det knæet, der tager belastningen.</p>
+          <p class="short" data-en="When the hip or the foot isn’t doing its job, the knee takes the load.">Når hoften eller foden ikke gør sit arbejde, tager knæet belastningen.</p>
+        </article>
+        <article class="step" data-step="2">
+          <h3 data-en="An old injury can still be talking.">En gammel skade kan stadig tale.</h3>
+          <p class="long" data-en="A sprained ankle in a football match 30 years ago can easily be behind knee pain today. The body tensed up to protect itself, and never fully let go.">En forstuvet fod i en fodboldkamp for 30 år siden kan sagtens være årsagen til smerter i knæet i dag. Kroppen spændte op for at beskytte sig og gav aldrig helt slip igen.</p>
+          <p class="short" data-en="An ankle sprained 30 years ago can still cause knee pain today.">En fod, der blev forstuvet for 30 år siden, kan stadig give ondt i knæet i dag.</p>
+        </article>
+        <article class="step" data-step="3">
+          <h3 data-en="That’s why I examine all of you.">Derfor undersøger jeg hele dig.</h3>
+          <p class="long" data-en="I test how you move and which muscles activate, step by step, until the pattern makes sense. Then you get a plan that fits your body.">Jeg tester, hvordan du bevæger dig, og hvilke muskler der aktiveres, trin for trin, indtil mønstret giver mening. Så får du en plan, der passer til din krop.</p>
+          <p class="short" data-en="I test how you move until the pattern makes sense, then you get a plan.">Jeg tester, hvordan du bevæger dig, til mønstret giver mening. Så får du en plan.</p>
+          <a class="btn btn-primary" href="https://ezme.io/c/na/of4I" target="_blank" rel="noopener" data-en="Find your cause: book a free screening">Find din årsag: book gratis screening</a>
+        </article>
+      </div>
     </div>
-    <article class="step" data-step="0">
-      <span class="step-n">01</span>
-      <h3 data-en="This is where you feel it.">Det er her, du mærker det.</h3>
-      <p data-en="The knee is often the <em>tell-tale</em>. It’s where the pain shows up, but not necessarily where the problem started.">Knæet er ofte <em>sladrehanken</em>. Det er dér, smerten melder sig, men ikke nødvendigvis dér, problemet startede.</p>
-    </article>
-    <article class="step" data-step="1">
-      <span class="step-n">02</span>
-      <h3 data-en="The knee is caught in the middle.">Knæet sidder i klemme.</h3>
-      <p data-en="The knee sits between the hip and the foot. When one of them isn’t doing its job, the knee takes the load.">Knæet sidder mellem hoften og foden. Når en af dem ikke gør sit arbejde, er det knæet, der tager belastningen.</p>
-    </article>
-    <article class="step" data-step="2">
-      <span class="step-n">03</span>
-      <h3 data-en="An old injury can still be talking.">En gammel skade kan stadig tale.</h3>
-      <p data-en="A sprained ankle in a football match 30 years ago can easily be behind knee pain today. The body tensed up to protect itself, and never fully let go.">En forstuvet fod i en fodboldkamp for 30 år siden kan sagtens være årsagen til smerter i knæet i dag. Kroppen spændte op for at beskytte sig og gav aldrig helt slip igen.</p>
-    </article>
-    <article class="step" data-step="3">
-      <span class="step-n">04</span>
-      <h3 data-en="That’s why I examine all of you.">Derfor undersøger jeg hele dig.</h3>
-      <p data-en="I test how you move and which muscles activate, step by step, until the pattern makes sense. Then you get a plan that fits your body.">Jeg tester, hvordan du bevæger dig, og hvilke muskler der aktiveres, trin for trin, indtil mønstret giver mening. Så får du en plan, der passer til din krop.</p>
-      <a class="btn btn-primary" href="https://ezme.io/c/na/of4I" target="_blank" rel="noopener" data-en="Find your cause: book a free screening">Find din årsag: book gratis screening</a>
-    </article>
+    <div class="chain-stage" aria-hidden="true">
+      <canvas id="body3d"></canvas>
+      <div class="chain-labels" id="chain-labels"></div>
+      <div class="chain-poster" id="chain-poster">
+        <img class="on" src="assets/3d/steps/step-1.webp" alt="">
+        <img src="assets/3d/steps/step-2.webp" alt="" loading="lazy">
+        <img src="assets/3d/steps/step-3.webp" alt="" loading="lazy">
+        <img src="assets/3d/steps/step-4.webp" alt="" loading="lazy">
+      </div>
+    </div>
   </div>
 </section>
 
@@ -290,8 +288,7 @@
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div>
-      <img class="footer-logo logo-on-light" src="assets/logo/logo-warm.svg" alt="Knæeksperten" width="2198" height="512" loading="lazy">
-      <img class="footer-logo logo-on-dark" src="assets/logo/logo-light.svg" alt="Knæeksperten" width="2198" height="512" loading="lazy">
+      <img class="footer-logo" src="assets/logo/logo-warm.svg" alt="Knæeksperten" width="2198" height="512" loading="lazy">
       <p data-en="Physiotherapy specialising in knees, by Caspar Frausing / fysPLUS">Fysioterapi med speciale i knæ v/ Caspar Frausing / fysPLUS</p>
       <p class="credit">3D anatomy: BodyParts3D, © The Database Center for Life Science, CC BY 4.0</p>
     </div>
@@ -322,14 +319,6 @@
     <a class="btn btn-primary btn-sm" href="https://ezme.io/c/na/of4I" target="_blank" rel="noopener" data-en="Sounds like me: book a screening">Lyder som mig: book screening</a>
   </div>
 </dialog>
-
-<!-- Prototype-only controls -->
-<aside class="proto" aria-label="Prototype controls">
-  <span class="proto-label">Prototype · stil</span>
-  <button type="button" data-set-theme="ro">Ro</button>
-  <button type="button" data-set-theme="varm" aria-pressed="true">Varm</button>
-  <button type="button" data-set-theme="praecis">Præcis</button>
-</aside>
 
 <script type="module" src="app.js"></script>
 </body>

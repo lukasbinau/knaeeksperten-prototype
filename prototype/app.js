@@ -49,17 +49,39 @@ modal.addEventListener("close", () => { iframe.src = "about:blank"; });
 
 /* ---------- 3D ---------- */
 const body = initBody3D(document.getElementById("body3d"), document.getElementById("chain-labels"), document.getElementById("chain-poster"));
-const steps = [...document.querySelectorAll(".step")];
-const stepObserver = new IntersectionObserver((entries) => {
-  for (const en of entries) {
-    if (en.isIntersecting) {
-      steps.forEach((s) => s.classList.toggle("active", s === en.target));
-      body?.setStep(Number(en.target.dataset.step));
-    }
+/* pinned scroll story: progress through the section picks the step; bars fill continuously */
+const chain = document.querySelector(".chain");
+const pin = chain.querySelector(".chain-pin");
+const steps = [...chain.querySelectorAll(".step")];
+const cpButtons = [...chain.querySelectorAll(".chain-progress button")];
+const N = steps.length;
+let currentStep = -1;
+
+function chainRange() {
+  const pinTop = parseFloat(getComputedStyle(pin).top) || 0;
+  const start = chain.getBoundingClientRect().top + scrollY - pinTop;
+  return { start, length: Math.max(1, chain.offsetHeight - pin.offsetHeight) };
+}
+function updateChain() {
+  const { start, length } = chainRange();
+  const f = Math.min(Math.max((scrollY - start) / length, 0), 0.9999) * N;
+  const step = Math.floor(f);
+  cpButtons.forEach((btn, i) => btn.style.setProperty("--p", Math.min(Math.max(f - i, 0), 1).toFixed(3)));
+  if (step !== currentStep) {
+    currentStep = step;
+    steps.forEach((s, i) => s.classList.toggle("active", i === step));
+    cpButtons.forEach((btn, i) => { if (i === step) btn.setAttribute("aria-current", "step"); else btn.removeAttribute("aria-current"); });
+    body?.setStep(step);
   }
-}, { rootMargin: "-45% 0px -45% 0px" });
-steps.forEach((s) => stepObserver.observe(s));
-steps[0].classList.add("active");
+}
+let chainTick = false;
+addEventListener("scroll", () => { if (!chainTick) { chainTick = true; requestAnimationFrame(() => { chainTick = false; updateChain(); }); } }, { passive: true });
+addEventListener("resize", updateChain);
+updateChain();
+cpButtons.forEach((btn, i) => btn.addEventListener("click", () => {
+  const { start, length } = chainRange();
+  scrollTo({ top: start + length * (i + 0.5) / N, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+}));
 
 /* ---------- knee close-up tabs ---------- */
 const knee = initKnee3D(document.getElementById("knee3d"));
@@ -82,18 +104,7 @@ function setLang(lang) {
 }
 document.querySelector(".lang").addEventListener("click", () => setLang(root.lang === "en" ? "da" : "en"));
 
-/* ---------- prototype theme switcher ---------- */
-const themeBtns = [...document.querySelectorAll("[data-set-theme]")];
-function setTheme(theme) {
-  root.dataset.theme = theme;
-  themeBtns.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.setTheme === theme)));
-  localStorage.setItem("ke-theme", theme);
-  requestAnimationFrame(() => body?.setTheme());
-}
-themeBtns.forEach((b) => b.addEventListener("click", () => setTheme(b.dataset.setTheme)));
-
 const params = new URLSearchParams(location.search);
-setTheme(params.get("theme") || localStorage.getItem("ke-theme") || "varm");
 const startLang = params.get("lang") || localStorage.getItem("ke-lang");
 if (startLang === "en") setLang("en");
 
@@ -109,7 +120,8 @@ revealTargets.forEach((el) => revealObs.observe(el));
 const sticky = document.querySelector(".sticky-cta");
 const hero = document.querySelector(".hero");
 const final = document.querySelector(".final");
-let heroGone = false, finalIn = false;
-const upd = () => sticky.classList.toggle("show", heroGone && !finalIn);
+let heroGone = false, finalIn = false, chainIn = false;
+const upd = () => sticky.classList.toggle("show", heroGone && !finalIn && !chainIn);
+new IntersectionObserver(([e]) => { chainIn = e.isIntersecting; upd(); }, { rootMargin: "-40% 0px -40% 0px" }).observe(chain);
 new IntersectionObserver(([e]) => { heroGone = !e.isIntersecting; upd(); }).observe(hero);
 new IntersectionObserver(([e]) => { finalIn = e.isIntersecting; upd(); }).observe(final);
