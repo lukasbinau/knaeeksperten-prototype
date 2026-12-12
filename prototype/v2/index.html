@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Knæeksperten · Caspar Frausing</title>
+<link rel="icon" href="../favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-step="0" data-fx="lines zoom">
+<!-- TEST: the mannequins are stand-ins for a real photo of Caspar. Layers: 3d/blender/stage_treatment.py -->
+
+<header class="bar">
+  <a class="logo" href="#start" aria-label="Knæeksperten, til toppen"><img src="../assets/logo/logo-ink.svg" alt="Knæeksperten" width="2198" height="512"></a>
+  <button class="burger" type="button" aria-label="Åbn menu" aria-haspopup="dialog" aria-controls="menu"><i></i><i></i><i></i></button>
+</header>
+
+<dialog class="menu" id="menu" aria-label="Menu">
+  <button class="close" type="button" aria-label="Luk menu">×</button>
+  <nav>
+    <a href="../index.html#knaeproblemer">Knæproblemer</a>
+    <a href="../index.html#caspar">Om Caspar</a>
+    <a href="../index.html#forloeb">Sådan foregår det</a>
+    <a href="../index.html#priser">Priser</a>
+    <a href="tel:+4520620694">Ring 20 62 06 94</a>
+  </nav>
+</dialog>
+
+<main>
+  <section class="story" id="start" aria-label="Sådan ser Caspar på dit knæ">
+    <div class="pin">
+      <div class="stage" aria-hidden="true">
+        <picture class="layer l0"><source media="(max-aspect-ratio: 1/1)" srcset="img/tall-photo.webp"><img src="img/wide-photo.webp" alt=""></picture>
+        <picture class="layer l1"><source media="(max-aspect-ratio: 1/1)" srcset="img/tall-s1.webp"><img src="img/wide-s1.webp" alt=""></picture>
+        <picture class="layer l2"><source media="(max-aspect-ratio: 1/1)" srcset="img/tall-s2.webp"><img src="img/wide-s2.webp" alt=""></picture>
+        <picture class="layer l3"><source media="(max-aspect-ratio: 1/1)" srcset="img/tall-s3.webp"><img src="img/wide-s3.webp" alt=""></picture>
+        <div class="scanline"></div>
+        <i class="halo knee" data-from="1"></i><i class="halo hip" data-from="2"></i><i class="halo foot" data-from="2"></i><i class="halo back" data-from="3"></i>
+        <div class="dim"></div>
+        <svg class="chain wide" viewBox="0 0 1600 900">
+          <g data-from="2"><path class="line" pathLength="1" stroke="url(#hw)" d="M845 671C910 690 1010 735 1117 744"/><path class="flow" pathLength="1" d="M845 671C910 690 1010 735 1117 744"/>
+            <path class="line" pathLength="1" stroke="url(#aw)" d="M1389 755C1300 757 1200 752 1117 744"/><path class="flow" pathLength="1" d="M1389 755C1300 757 1200 752 1117 744"/></g>
+          <g data-from="3"><path class="line" pathLength="1" stroke="#4f8a12" d="M752 607C785 615 820 640 845 671"/><path class="flow" pathLength="1" d="M752 607C785 615 820 640 845 671"/></g>
+          <defs><linearGradient id="hw" gradientUnits="userSpaceOnUse" x1="845" x2="1117" y1="0" y2="0"><stop offset=".35" stop-color="#4f8a12"/><stop offset="1" stop-color="#e02400"/></linearGradient>
+            <linearGradient id="aw" gradientUnits="userSpaceOnUse" x1="1389" x2="1117" y1="0" y2="0"><stop offset=".35" stop-color="#4f8a12"/><stop offset="1" stop-color="#e02400"/></linearGradient></defs>
+        </svg>
+        <svg class="chain tall" viewBox="0 0 1000 2000">
+          <g data-from="2"><path class="line" pathLength="1" stroke="url(#ht)" d="M424 1152C470 1165 550 1196 629 1204"/><path class="flow" pathLength="1" d="M424 1152C470 1165 550 1196 629 1204"/>
+            <path class="line" pathLength="1" stroke="url(#at)" d="M830 1208C760 1212 690 1209 629 1204"/><path class="flow" pathLength="1" d="M830 1208C760 1212 690 1209 629 1204"/></g>
+          <g data-from="3"><path class="line" pathLength="1" stroke="#4f8a12" d="M350 1106C380 1112 405 1130 424 1152"/><path class="flow" pathLength="1" d="M350 1106C380 1112 405 1130 424 1152"/></g>
+          <defs><linearGradient id="ht" gradientUnits="userSpaceOnUse" x1="424" x2="629" y1="0" y2="0"><stop offset=".35" stop-color="#4f8a12"/><stop offset="1" stop-color="#e02400"/></linearGradient>
+            <linearGradient id="at" gradientUnits="userSpaceOnUse" x1="830" x2="629" y1="0" y2="0"><stop offset=".35" stop-color="#4f8a12"/><stop offset="1" stop-color="#e02400"/></linearGradient></defs>
+        </svg>
+        <!-- a marker sits exactly on each joint; its line and name keep the same size when the picture zooms -->
+        <div class="mark knee" data-from="1"><i class="ring"></i><i class="ring"></i><i class="dot"></i><i class="lead"></i><b>Knæ</b></div>
+        <div class="mark hip" data-from="2"><i class="dot"></i><i class="lead"></i><b>Hofte</b></div>
+        <div class="mark foot" data-from="2"><i class="dot"></i><i class="lead"></i><b>Ankel</b></div>
+        <div class="mark back" data-from="3"><i class="dot"></i><i class="lead"></i><b>Lænd</b></div>
+      </div>
+      <div class="copy">
+        <h1 data-s="0">Det gør ondt i knæet. Hvorfor?</h1>
+        <p data-s="1">Det er her, du mærker det.</p>
+        <p data-s="2">Men knæet sidder mellem hofte og ankel.</p>
+        <p data-s="3">Derfor undersøger jeg hele dig.</p>
+      </div>
+      <div class="hint" aria-hidden="true"><svg viewBox="0 0 24 14" width="24" height="14"><path d="M2 2l10 10L22 2" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    </div>
+    <i class="snap"></i><i class="snap"></i>
+  </section>
+
+  <section class="after" id="efter">
+    <div class="after-in">
+      <h2>Først finder vi ud af, hvad der foregår.</h2>
+      <p>30 minutter med Caspar. Vi taler om dine smerter, og jeg laver en indledende undersøgelse. Gratis og uforpligtende.</p>
+    </div>
+    <p class="credit">3D-anatomi: BodyParts3D, © The Database Center for Life Science, CC BY 4.0. Illustration, ikke en scanning.</p>
+  </section>
+</main>
+
+<a class="book" href="https://ezme.io/c/na/of4I" target="_blank" rel="noopener">Book gratis screening</a>
+<script src="app.js"></script>
+</body>
+</html>
