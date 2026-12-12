@@ -1,7 +1,7 @@
-name: Deploy prototype to GitHub Pages
+name: Deploy the new site (v2) to GitHub Pages
 on:
   push:
-    branches: [main]
+    branches: [live]
   workflow_dispatch:
 permissions:
   contents: read
@@ -18,9 +18,19 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      # v2 becomes the front page; only the files it uses are published
+      - name: Put the site together
+        run: |
+          mkdir -p _site/assets/logo
+          cp -r prototype/v2/. _site/
+          rm -f _site/phone.html _site/img/sec-hands.webp
+          cp prototype/assets/logo/logo-ink.svg _site/assets/logo/
+          cp prototype/favicon.svg _site/
+          sed -i 's#\.\./assets/#assets/#g; s#\.\./favicon#favicon#g' _site/index.html
+          ! grep -n '\.\./' _site/index.html _site/style.css _site/app.js
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: prototype
+          path: _site
       - id: deployment
         uses: actions/deploy-pages@v4
