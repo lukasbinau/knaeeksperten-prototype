@@ -20,6 +20,7 @@ let timers = null; // null = resting on the opening picture
 function read() {
   const started = scrollY > snaps[0].offsetHeight * .5;
   if (started && !timers) timers = PLAY.map(([ms, n]) => setTimeout(setStep, ms, n));
+  body.classList.toggle('past', scrollY > snaps[0].offsetHeight * 1.9);
   if (!started) { (timers || []).forEach(clearTimeout); timers = null; setStep(0); }
 }
 addEventListener('scroll', read, { passive: true });
