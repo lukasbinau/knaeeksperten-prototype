@@ -57,6 +57,9 @@ def relax(c):
     c = Vector(c); w = 1 - sm(.05, .13, c.z)
     if w > 0:
         piv = Vector((c.x, .01, .085)); c = piv + Matrix.Rotation(math.radians(48)*w, 3, "X") @ (c - piv)
+    k = 1 - sm(.40, .56, c.z)                                   # lower legs rest on the table
+    if k > 0:
+        piv = Vector((c.x, 0, .49)); c = piv + Matrix.Rotation(math.radians(-6)*k, 3, "X") @ (c - piv)
     c.y -= .055 * (1 - sm(.35, .95, c.z)); return c
 def st(p): return M @ relax(p)
 meshes = {o.name: o for o in S.objects if o.type == "MESH"}
@@ -124,7 +127,7 @@ for o in (therapist,):
         l = sm(.85, 1.15, v.co.z) if w == 0 else 1
         piv = Vector((0, 0, .95)); c = piv + Matrix.Rotation(math.radians(14)*l, 3, "X") @ (c - piv)
         v.co = c
-    o.location = (-1.13, .50, .07)
+    o.scale = (1.05,)*3; o.location = (-1.13, .52, 0)   # 1.80 m tall, feet on the floor
 
 def box(n, loc, size, col, bevel=.02):
     bpy.ops.mesh.primitive_cube_add(location=loc); o = bpy.context.object; o.name = n; o.scale = [x/2 for x in size]
@@ -147,6 +150,8 @@ CAM = {"ref": ((-.95, -3.6, 1.15), (-.95, 0, 1.0), 52),    # the reference pictu
        "a": ((.1, -3.3, 1.85), (-.86, 0, 1.17), 54),       # slightly higher, a bit to the right
        "wide": ((.1, -3.3, 1.85), (-1.06, 0, 1.24), 47),    # final desktop: angle A, room for text top left
        "tall": ((.1, -3.3, 1.85), (-.80, 0, 1.22), 57),      # final phone, portrait
+       "tele": ((.72, -5.5, 2.12), (-.88, 0, 1.05), 74),     # photo template: same angle from 5.8 m, so feet don't balloon
+       "teletall": ((.72, -5.5, 2.12), (-.83, 0, 1.22), 86),
        "b": ((1.05, -2.9, 2.0), (-.83, 0, 1.15), 53)}     # clearly to the right, leg comes towards us
 S.render.engine = "BLENDER_EEVEE"; S.render.resolution_x = W; S.render.resolution_y = int(W*9/16); S.eevee.taa_render_samples = 64
 try: S.eevee.use_raytracing = True
@@ -170,7 +175,7 @@ for state in STATES:
         if inside: o.data.materials.clear(); o.data.materials.append(bone if n.endswith(("bone", "bones")) else mus)
     for c in CAMS:
         p, t, l = CAM[c]; cam.location = p; cam.rotation_euler = (Vector(t)-cam.location).to_track_quat("-Z", "Y").to_euler(); cd.lens = l
-        tall = c == "tall"; cd.sensor_fit = "HORIZONTAL"
+        tall = c in ("tall", "teletall"); cd.sensor_fit = "HORIZONTAL"
         S.render.resolution_x = W; S.render.resolution_y = int(W*(2 if tall else 9/16))
         bpy.context.view_layer.update()
         pos[c] = {k: [round(100*v.x, 1), round(100*(1-v.y), 1)] for k in SP for v in [world_to_camera_view(S, cam, st(SP[k][0]))]}

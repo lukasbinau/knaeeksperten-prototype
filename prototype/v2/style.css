@@ -24,28 +24,28 @@ h1,h2,.copy p { font-family:"Fraunces",Georgia,serif; font-weight:500; letter-sp
 
 /* the story: two screens tall. One scroll leaves the opening picture and plays the whole story (app.js) */
 .story { position:relative; }
-.pin { position:sticky; top:0; height:100vh; height:100dvh; margin-bottom:-100vh; margin-bottom:-100dvh; overflow:hidden; background:#c7c3bc; }
+.pin { position:sticky; top:0; height:100vh; height:100dvh; margin-bottom:-100vh; margin-bottom:-100dvh; overflow:hidden; background:#c6c0b8; }
 .snap { display:block; height:100vh; height:100dvh; scroll-snap-align:start; scroll-snap-stop:always; }
 
 /* the stage always covers the screen, so labels stay glued to the picture */
 .stage { --r:16/9; --w:max(100vw,100dvh*16/9); position:absolute; left:50%; bottom:0; width:var(--w); aspect-ratio:var(--r); translate:-50% 0;
   /* zoom: put picture point (fx,fy) at stage point (tx,ty), both in % */
-  --fx:69.8; --fy:82.7; --tx:69.8; --ty:82.7; --z:1;
+  --fx:62.83; --fy:65.51; --tx:62.83; --ty:65.51; --z:1;
   transform-origin:0 0; transform:translate(calc((var(--tx) - var(--fx)*var(--z))*1%),calc((var(--ty) - var(--fy)*var(--z))*1%)) scale(var(--z)); transition:--z 1.8s var(--ease),transform 1.8s var(--ease); }
-[data-fx~="zoom"][data-step="1"] .stage { --z:1.65; --tx:62; --ty:73; }
-[data-fx~="zoom"][data-step="2"] .stage { --z:1.28; --tx:65; --ty:79; }
+[data-fx~="zoom"][data-step="1"] .stage { --z:1.65; --tx:60; --ty:67; }
+[data-fx~="zoom"][data-step="2"] .stage { --z:1.25; --tx:62; --ty:68; }
 .layer, .layer img { position:absolute; inset:0; width:100%; height:100%; display:block; }
 .layer { transition:opacity .9s ease; }
 .l1 { clip-path:inset(0 100% 0 0); transition:clip-path 1.5s var(--ease); }
 .l2,.l3 { opacity:0; }
 body:not([data-step="0"]) .l1 { clip-path:inset(0 0 0 0); }
 [data-step="2"] .l2, [data-step="3"] .l2, [data-step="3"] .l3 { opacity:1; }
-.scanline { position:absolute; top:56%; bottom:0; left:0; width:3px; opacity:0; background:linear-gradient(transparent,#fff 25%,#fff 75%,transparent); box-shadow:0 0 26px 7px rgba(255,255,255,.75); }
+.scanline { position:absolute; top:40%; bottom:8%; left:0; width:3px; opacity:0; background:linear-gradient(transparent,#fff 25%,#fff 75%,transparent); box-shadow:0 0 26px 7px rgba(255,255,255,.75); }
 .scan .scanline { animation:scan 1.5s var(--ease); }
 @keyframes scan { 0%{left:0;opacity:0} 12%{opacity:1} 88%{opacity:1} 100%{left:100%;opacity:0} }
 
 /* quiet the surroundings while the leg is explained */
-.dim { position:absolute; inset:0; background:radial-gradient(ellipse 34% 30% at 69% 80%,transparent 45%,rgba(43,32,25,.15) 130%); opacity:0; transition:opacity 1.4s ease; }
+.dim { position:absolute; inset:0; background:radial-gradient(ellipse 36% 30% at 63% 63%,transparent 45%,rgba(43,32,25,.15) 130%); opacity:0; transition:opacity 1.4s ease; }
 [data-fx~="lines"][data-step="1"] .dim, [data-fx~="lines"][data-step="2"] .dim { opacity:1; }
 
 /* light travelling along the leg, from hip and ankle into the knee */
@@ -71,19 +71,19 @@ body:not([data-step="0"]) .l1 { clip-path:inset(0 0 0 0); }
 [data-fx~="lines"] .mark.on .ring { animation:ring 2.6s ease-out 1s infinite; }
 [data-fx~="lines"] .mark.on .ring + .ring { animation-delay:2.3s; }
 @keyframes ring { 0% { opacity:0; scale:.15; } 18% { opacity:.6; } 100% { opacity:0; scale:1; } }
-.mark.knee { --x:69.8%; --y:82.7%; --c:var(--pain); }
-.mark.hip  { --x:52.8%; --y:74.5%; }
-.mark.foot { --x:86.8%; --y:83.9%; }
-.mark.back { --x:47%;   --y:67.4%; }
+.mark.knee { --x:62.83%; --y:65.51%; --c:var(--pain); }
+.mark.hip  { --x:47.85%; --y:60.42%; }
+.mark.foot { --x:76.82%; --y:68.29%; }
+.mark.back { --x:41.99%; --y:54.63%; }
 .mark.back b { left:calc(var(--len)*-.57); bottom:calc(var(--len)*.81); translate:-70% 0; } .mark.back .lead { rotate:-35deg; transform-origin:bottom; }
 
 /* a soft heartbeat of light on each lit area */
 .halo { position:absolute; left:var(--x); top:var(--y); width:var(--d,13%); aspect-ratio:2; translate:-50% -50%; border-radius:50%; background:radial-gradient(circle,var(--c) 0,transparent 68%); mix-blend-mode:multiply; opacity:0; transition:opacity .9s ease .5s; }
 .halo.on { opacity:1; animation:beat 2.2s ease-in-out 1.2s infinite; }
-.halo.knee { --x:69.8%; --y:80.5%; --c:rgba(226,40,0,.6); --d:16%; }
-.halo.hip  { --x:52.8%; --y:74.5%; --c:rgba(84,140,20,.5); }
-.halo.foot { --x:86.8%; --y:82.6%; --c:rgba(84,140,20,.5); --d:10%; }
-.halo.back { --x:47%;   --y:67.4%; --c:rgba(84,140,20,.5); --d:13%; }
+.halo.knee { --x:62.83%; --y:65.51%; --c:rgba(226,40,0,.34); --d:11%; }
+.halo.hip  { --x:47.85%; --y:60.42%; --c:rgba(84,140,20,.28); }
+.halo.foot { --x:76.82%; --y:68.29%; --c:rgba(84,140,20,.28); --d:10%; }
+.halo.back { --x:41.99%; --y:54.63%; --c:rgba(84,140,20,.28); --d:13%; }
 @keyframes beat { 50% { opacity:.55; scale:1.14; } }
 
 .copy { position:absolute; right:clamp(24px,4vw,72px); top:clamp(96px,15vh,170px); width:min(33vw,520px); }
@@ -105,21 +105,21 @@ body:not([data-step="0"]) .l1 { clip-path:inset(0 0 0 0); }
   .stage { --w:100vw; -webkit-mask-image:linear-gradient(transparent,#000 14%); mask-image:linear-gradient(transparent,#000 14%); }
   .copy { top:clamp(90px,15vh,180px); left:clamp(24px,6vw,104px); right:24px; width:auto; }
   .mark { --len:38px; }
-  [data-fx~="zoom"][data-step="1"] .stage { --z:1.35; --tx:62; --ty:78; }
-  [data-fx~="zoom"][data-step="2"] .stage { --z:1.12; --tx:67; --ty:81; }
+  [data-fx~="zoom"][data-step="1"] .stage { --z:1.35; --tx:60; --ty:68; }
+  [data-fx~="zoom"][data-step="2"] .stage { --z:1.12; --tx:62; --ty:67; }
 }
 
 /* phones: the picture moves in on the leg, then back out */
 @media (max-aspect-ratio:1/1) {
-  .stage { --r:1/2; --w:max(100vw,50dvh); bottom:auto; top:50%; translate:-50% -50%; --fx:62.9; --fy:60.2; --tx:62.9; --ty:60.2; }
+  .stage { --r:1/2; --w:max(100vw,50dvh); bottom:auto; top:50%; translate:-50% -50%; --fx:68.46; --fy:67.94; --tx:68.46; --ty:67.94; }
   .chain.wide { display:none; } .chain.tall { display:block; } .line { stroke-width:3; } .flow { stroke-width:4.5; }
-  .dim { background:radial-gradient(ellipse 60% 16% at 63% 59%,transparent 45%,rgba(43,32,25,.15) 130%); }
+  .dim { background:radial-gradient(ellipse 60% 16% at 60% 63%,transparent 45%,rgba(43,32,25,.15) 130%); }
   .mark { --len:40px; } .mark b { font-size:14px; padding:3px 10px; } .ring { width:56px; height:56px; margin:-28px; }
-  .mark.knee { --x:62.9%; --y:60.2%; } .mark.hip { --x:42.4%; --y:57.6%; } .mark.foot { --x:83%; --y:60.4%; } .mark.back { --x:35%; --y:55.3%; }
-  .halo.knee { --x:62.9%; --y:59.5%; --d:21%; } .halo.hip { --x:42.4%; --y:57.6%; --d:19%; } .halo.foot { --x:83%; --y:60%; --d:13%; } .halo.back { --x:35%; --y:55.3%; --d:16%; }
-  [data-fx~="zoom"][data-step="1"] .stage { --z:1.8; --tx:52; --ty:68; }
-  [data-fx~="zoom"][data-step="2"] .stage { --z:1.4; --tx:57; --ty:67; }
-  .scanline { top:50%; bottom:35%; }
+  .mark.knee { --x:68.46%; --y:67.94%; } .mark.hip { --x:49.32%; --y:66.09%; } .mark.foot { --x:86.31%; --y:68.96%; } .mark.back { --x:41.74%; --y:64.0%; }
+  .halo.knee { --x:68.46%; --y:67.94%; --d:15%; } .halo.hip { --x:49.32%; --y:66.09%; --d:19%; } .halo.foot { --x:86.31%; --y:68.96%; --d:13%; } .halo.back { --x:41.74%; --y:64.0%; --d:16%; }
+  [data-fx~="zoom"][data-step="1"] .stage { --z:1.7; --tx:52; --ty:68; }
+  [data-fx~="zoom"][data-step="2"] .stage { --z:1.35; --tx:54; --ty:68; }
+  .scanline { top:53%; bottom:28%; }
   .copy { top:clamp(104px,16vh,150px); left:24px; right:24px; width:auto; }
   .copy > * { font-size:clamp(2.2rem,10vw,3.4rem); }
   .book { padding:18px 30px; }

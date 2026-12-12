@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body data-step="0" data-fx="lines zoom">
-<!-- TEST: the mannequins are stand-ins for a real photo of Caspar. Layers: 3d/blender/stage_treatment.py -->
+<!-- TEST: AI-generated placeholder photo, must be replaced by a real photo of Caspar before launch. Layers: 3d/blender/photo_*.py -->
 
 <header class="bar">
   <a class="logo" href="#start" aria-label="Knæeksperten, til toppen"><img src="../assets/logo/logo-ink.svg" alt="Knæeksperten" width="2198" height="512"></a>
@@ -42,18 +42,18 @@
         <i class="halo knee" data-from="1"></i><i class="halo hip" data-from="2"></i><i class="halo foot" data-from="2"></i><i class="halo back" data-from="3"></i>
         <div class="dim"></div>
         <svg class="chain wide" viewBox="0 0 1600 900">
-          <g data-from="2"><path class="line" pathLength="1" stroke="url(#hw)" d="M845 671C910 690 1010 735 1117 744"/><path class="flow" pathLength="1" d="M845 671C910 690 1010 735 1117 744"/>
-            <path class="line" pathLength="1" stroke="url(#aw)" d="M1389 755C1300 757 1200 752 1117 744"/><path class="flow" pathLength="1" d="M1389 755C1300 757 1200 752 1117 744"/></g>
-          <g data-from="3"><path class="line" pathLength="1" stroke="#4f8a12" d="M752 607C785 615 820 640 845 671"/><path class="flow" pathLength="1" d="M752 607C785 615 820 640 845 671"/></g>
-          <defs><linearGradient id="hw" gradientUnits="userSpaceOnUse" x1="845" x2="1117" y1="0" y2="0"><stop offset=".35" stop-color="#4f8a12"/><stop offset="1" stop-color="#e02400"/></linearGradient>
-            <linearGradient id="aw" gradientUnits="userSpaceOnUse" x1="1389" x2="1117" y1="0" y2="0"><stop offset=".35" stop-color="#4f8a12"/><stop offset="1" stop-color="#e02400"/></linearGradient></defs>
+          <g data-from="2"><path class="line" pathLength="1" stroke="url(#hw)" d="M765 543C844 566 926 581 1005 589"/><path class="flow" pathLength="1" d="M765 543C844 566 926 581 1005 589"/>
+            <path class="line" pathLength="1" stroke="url(#aw)" d="M1229 614C1155 609 1079 601 1005 589"/><path class="flow" pathLength="1" d="M1229 614C1155 609 1079 601 1005 589"/></g>
+          <g data-from="3"><path class="line" pathLength="1" stroke="#4f8a12" d="M671 491C702 508 734 526 765 543"/><path class="flow" pathLength="1" d="M671 491C702 508 734 526 765 543"/></g>
+          <defs><linearGradient id="hw" gradientUnits="userSpaceOnUse" x1="765" x2="1005" y1="0" y2="0"><stop offset=".35" stop-color="#4f8a12"/><stop offset="1" stop-color="#e02400"/></linearGradient>
+            <linearGradient id="aw" gradientUnits="userSpaceOnUse" x1="1229" x2="1005" y1="0" y2="0"><stop offset=".35" stop-color="#4f8a12"/><stop offset="1" stop-color="#e02400"/></linearGradient></defs>
         </svg>
         <svg class="chain tall" viewBox="0 0 1000 2000">
-          <g data-from="2"><path class="line" pathLength="1" stroke="url(#ht)" d="M424 1152C470 1165 550 1196 629 1204"/><path class="flow" pathLength="1" d="M424 1152C470 1165 550 1196 629 1204"/>
-            <path class="line" pathLength="1" stroke="url(#at)" d="M830 1208C760 1212 690 1209 629 1204"/><path class="flow" pathLength="1" d="M830 1208C760 1212 690 1209 629 1204"/></g>
-          <g data-from="3"><path class="line" pathLength="1" stroke="#4f8a12" d="M350 1106C380 1112 405 1130 424 1152"/><path class="flow" pathLength="1" d="M350 1106C380 1112 405 1130 424 1152"/></g>
-          <defs><linearGradient id="ht" gradientUnits="userSpaceOnUse" x1="424" x2="629" y1="0" y2="0"><stop offset=".35" stop-color="#4f8a12"/><stop offset="1" stop-color="#e02400"/></linearGradient>
-            <linearGradient id="at" gradientUnits="userSpaceOnUse" x1="830" x2="629" y1="0" y2="0"><stop offset=".35" stop-color="#4f8a12"/><stop offset="1" stop-color="#e02400"/></linearGradient></defs>
+          <g data-from="2"><path class="line" pathLength="1" stroke="url(#ht)" d="M493 1321C556 1350 621 1362 684 1358"/><path class="flow" pathLength="1" d="M493 1321C556 1350 621 1362 684 1358"/>
+            <path class="line" pathLength="1" stroke="url(#at)" d="M863 1379C804 1380 743 1373 684 1358"/><path class="flow" pathLength="1" d="M863 1379C804 1380 743 1373 684 1358"/></g>
+          <g data-from="3"><path class="line" pathLength="1" stroke="#4f8a12" d="M417 1280C442 1293 468 1308 493 1321"/><path class="flow" pathLength="1" d="M417 1280C442 1293 468 1308 493 1321"/></g>
+          <defs><linearGradient id="ht" gradientUnits="userSpaceOnUse" x1="493" x2="684" y1="0" y2="0"><stop offset=".35" stop-color="#4f8a12"/><stop offset="1" stop-color="#e02400"/></linearGradient>
+            <linearGradient id="at" gradientUnits="userSpaceOnUse" x1="863" x2="684" y1="0" y2="0"><stop offset=".35" stop-color="#4f8a12"/><stop offset="1" stop-color="#e02400"/></linearGradient></defs>
         </svg>
         <!-- a marker sits exactly on each joint; its line and name keep the same size when the picture zooms -->
         <div class="mark knee" data-from="1"><i class="ring"></i><i class="ring"></i><i class="dot"></i><i class="lead"></i><b>Knæ</b></div>
