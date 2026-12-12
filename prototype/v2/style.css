@@ -33,7 +33,7 @@ h1,h2,.copy p { font-family:"Fraunces",Georgia,serif; font-weight:500; letter-sp
   --fx:62.83; --fy:65.51; --tx:62.83; --ty:65.51; --z:1;
   transform-origin:0 0; transform:translate(calc((var(--tx) - var(--fx)*var(--z))*1%),calc((var(--ty) - var(--fy)*var(--z))*1%)) scale(var(--z)); transition:--z 1.8s var(--ease),transform 1.8s var(--ease); }
 [data-fx~="zoom"][data-step="1"] .stage { --z:1.65; --tx:60; --ty:67; }
-[data-fx~="zoom"][data-step="2"] .stage { --z:1.25; --tx:62; --ty:68; }
+[data-fx~="zoom"][data-step="2"] .stage { --z:1.05; --tx:62; --ty:66; }
 .layer, .layer img { position:absolute; inset:0; width:100%; height:100%; display:block; }
 .layer { transition:opacity .9s ease; }
 .l1 { clip-path:inset(0 100% 0 0); transition:clip-path 1.5s var(--ease); }
@@ -142,6 +142,17 @@ body:not([data-step="0"]) .l1 { clip-path:inset(0 0 0 0); }
   .meet-copy { padding:52px var(--pad) 72px; }
   .review-row p { min-height:110px; }
   .page footer { grid-template-columns:1fr; gap:28px; }
+}
+
+/* wide, low windows (a normal desktop browser): line the picture up with the top so the head is never cut off; only floor is lost */
+@media (min-aspect-ratio:16/9) {
+  .stage { bottom:auto; top:0; }
+  [data-fx~="zoom"][data-step="1"] .stage { --ty:56; }
+  [data-fx~="zoom"][data-step="2"] .stage { --ty:65.5; }
+}
+/* very wide screens: stop growing before the body is cut, and let the wall fade out at the sides */
+@media (min-aspect-ratio:11/5) {
+  .stage { --w:calc(100dvh*2.2); -webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent); mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent); }
 }
 
 /* squarish windows and tablets: whole scene at the bottom, wall continues above, so the leg is never cropped */
