@@ -1,3 +1,4 @@
+@property --fill { syntax:"<length>"; inherits:true; initial-value:0px; }
 @property --z { syntax:"<number>"; inherits:true; initial-value:1; }
 :root { --bg:#f2e9dd; --ink:#2b2019; --ink-2:#5a4a3e; --accent:#a3441f; --pain:#c3300f; --cause:#4d6a22; --ease:cubic-bezier(.4,0,.15,1); }
 *,*::before,*::after { box-sizing:border-box; }
@@ -12,8 +13,17 @@ h1,h2,.copy p { font-family:"Fraunces",Georgia,serif; font-weight:500; letter-sp
 .logo img { display:block; width:clamp(150px,14vw,200px); height:auto; }
 .burger { width:48px; height:48px; margin-right:-10px; border:0; background:none; cursor:pointer; display:grid; align-content:center; justify-items:center; gap:6px; }
 .burger i { width:28px; height:2.5px; border-radius:2px; background:var(--ink); }
-.book { position:fixed; z-index:10; left:50%; bottom:max(24px,env(safe-area-inset-bottom)); transform:translateX(-50%); padding:17px 34px; border-radius:99px; background:var(--accent); color:#fff8f0; font-weight:600; line-height:1.2; text-decoration:none; white-space:nowrap; box-shadow:0 8px 28px rgba(43,32,25,.28); transition:background .2s; }
-.book:hover { background:#8b3817; }
+.book { position:fixed; z-index:10; left:50%; bottom:max(24px,env(safe-area-inset-bottom)); transform:translateX(-50%); display:flex; align-items:center; gap:18px; padding:9px 10px 9px 30px; border:1.5px solid rgba(163,68,31,.5); border-radius:99px; color:var(--ink); font-weight:600; line-height:1.2; text-decoration:none; white-space:nowrap; box-shadow:0 8px 26px rgba(43,32,25,.2);
+  background:radial-gradient(circle at calc(100% - 31px) 50%,var(--accent) var(--fill),#fffaf3 calc(var(--fill) + 1px)); transition:--fill .55s var(--ease),color .25s; }
+.book-dot { display:grid; place-items:center; width:42px; height:42px; border-radius:50%; overflow:hidden; background:var(--accent); color:#fff8f0; }
+/* attention: every 7 s a soft ring leaves the button and the arrow passes through its circle */
+.book::after { content:""; position:absolute; inset:-1.5px; border-radius:inherit; pointer-events:none; animation:call 7s ease-out 2.5s infinite; }
+.book-dot svg { animation:pass 7s var(--ease) 2.5s infinite; }
+@keyframes call { 0% { box-shadow:0 0 0 0 rgba(163,68,31,.55); } 22%,100% { box-shadow:0 0 0 20px rgba(163,68,31,0); } }
+@keyframes pass { 0% { transform:none; } 5% { transform:translateX(34px); } 5.01% { transform:translateX(-34px); } 12%,100% { transform:none; } }
+/* never compete with the story: quiet while it plays, then call right after the last sentence */
+[data-step="1"] .book::after, [data-step="2"] .book::after, [data-step="1"] .book-dot svg, [data-step="2"] .book-dot svg { animation:none; }
+@media (hover:hover) { .book:hover { --fill:360px; color:#fff8f0; } .book:hover::after { animation:none; } }
 
 .menu { margin:0 0 0 auto; width:min(440px,100%); max-width:none; height:100dvh; max-height:none; border:0; padding:104px 40px 40px; background:var(--bg); color:var(--ink); }
 .menu::backdrop { background:rgba(43,32,25,.45); }
@@ -177,6 +187,5 @@ body:not([data-step="0"]) .l1 { clip-path:inset(0 0 0 0); }
   .scanline { top:53%; bottom:28%; }
   .copy { top:clamp(104px,16vh,150px); left:24px; right:24px; width:auto; }
   .copy > * { font-size:clamp(2.2rem,10vw,3.4rem); }
-  .book { padding:18px 30px; }
 }
-@media (prefers-reduced-motion:reduce) { *,*::before { animation:none !important; transition-duration:.01s !important; transition-delay:0s !important; } }
+@media (prefers-reduced-motion:reduce) { *,*::before,*::after { animation:none !important; transition-duration:.01s !important; transition-delay:0s !important; } }
